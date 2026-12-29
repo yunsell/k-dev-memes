@@ -1,5 +1,5 @@
 name: 🎭 새로운 개발밈 제보하기 (노코드)
-description: PR 없이 이슈로 한국 개발자 밈 짤방이나 레전드 코드 주석을 제보합니다!
+description: PR 없이 이슈에 짤방 이미지만 올려서 개발밈 아카이브에 제보합니다!
 title: "[밈 제보] "
 labels: ["meme-submission"]
 body:
@@ -7,51 +7,41 @@ body:
     id: title
     attributes:
       label: 밈 제목
-      placeholder: "예: 금요일 17시 55분 배포 시도"
+      placeholder: "예: 프로그램의 완성 과정 (고양이 8컷)"
     validations:
       required: true
 
   - type: dropdown
     id: category
     attributes:
-      label: 카테고리 (Explorer 폴더)
+      label: 카테고리
       options:
-        - 01-pr-review (PR 리뷰 & LGTM)
-        - 02-deploy-ops (금요일 배포 & 장애)
-        - 03-legacy-bug (레거시 & 버그)
-        - 04-communication (기획변경 & 판교사투리)
-        - 05-work-life (칼퇴 & 야근 & 월급)
-        - 06-ai-vibe (AI & 바이브코딩)
-        - 07-code-comments (전설의 주석 & 코드 밈)
+        - 🚀 기획 · 개발 · 마감의 현실 (01-dev-lifecycle)
+        - 🐛 코딩 · 디버깅 · 리팩토링 (02-coding-debugging)
+        - 🎨 프론트엔드 · 백엔드 · UX 대참사 (03-frontend-ux)
+        - 🔥 배포 · Git · 인프라 · 보안 (04-deploy-git-infra)
+        - ☕ 개발자 일상 · 복붙 · 커리어 (05-dev-life)
     validations:
       required: true
 
   - type: textarea
-    id: content
+    id: image
     attributes:
-      label: 이미지 첨부 또는 코드 밈 내용
-      description: 이미지를 이 입력창에 드래그 앤 드롭하거나, 코드/주석 밈 텍스트를 붙여넣어 주세요.
+      label: 짤방 이미지 첨부
+      description: 짤방 이미지(.jpg, .png, .gif, .webp)를 이 칸에 드래그 앤 드롭해 주세요!
     validations:
       required: true
 
   - type: input
     id: caption
     attributes:
-      label: 공감 한 줄 설명 (Caption)
-      placeholder: "예: 작은 CSS 수정이라 괜찮을 줄 알았습니다..."
-    validations:
-      required: true
-
-  - type: input
-    id: tags
-    attributes:
-      label: 검색 태그 (쉼표로 구분)
-      placeholder: "예: 금요일배포, 롤백, 기도, 장애"
+      label: 한 줄 공감 설명
+      placeholder: "예: 원래 계획한 디자인과 여러 번 업데이트를 거친 뒤의 현실..."
     validations:
       required: true
 
   - type: input
     id: source
     attributes:
-      label: 출처 (직접 제작 시 '직접 제작' 입력)
-      placeholder: "출처 URL 또는 직접 제작"
+      label: 출처 (선택)
+      placeholder: "출처 URL, 커뮤니티명 또는 직접 제작"

@@ -1,0 +1,40 @@
+name: Validate & Auto-Update README
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - 'memes.json'
+      - 'images/**'
+      - 'scripts/generate-readme.mjs'
+
+permissions:
+  contents: write
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate memes.json and regenerate README
+        run: node scripts/generate-readme.mjs
+
+      - name: Auto-commit updated README on main
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          if [[ -n "$(git status --porcelain README.md)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "docs: README.md 밈 아카이브 자동 갱신"
+            git push
+          fi
