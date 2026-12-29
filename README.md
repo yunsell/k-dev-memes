@@ -4,9 +4,11 @@
 
 **PR 리뷰, 슬랙, 발표 자료, 야근 중 현타 올 때 바로 꺼내 쓰는 개발자 밈 모음집**
 
-![Total Memes](https://img.shields.io/badge/총_짤방-36개-blue?style=for-the-badge) ![Static](https://img.shields.io/badge/만화·이미지-28개-emerald?style=for-the-badge) ![GIF](https://img.shields.io/badge/상황별_움짤-8개-orange?style=for-the-badge) ![PRs Welcome](https://img.shields.io/badge/PR_제보-환영-brightgreen?style=for-the-badge)
+![Total Memes](https://img.shields.io/badge/총_짤방-36개-007acc?style=for-the-badge) ![Static](https://img.shields.io/badge/만화·이미지-28개-10b981?style=for-the-badge) ![GIF](https://img.shields.io/badge/상황별_움짤-8개-f59e0b?style=for-the-badge) ![PRs Welcome](https://img.shields.io/badge/PR_제보-환영-2ea44f?style=for-the-badge)
 
-> ⭐ 마음에 드는 짤을 발견하셨다면 우측 상단 **Star**를 눌러 즐겨찾기해 두세요!<br/>> 🎭 각 짤방 아래의 **`PR 코멘트 / 슬랙용 Markdown 복사`**를 펼치면 GitHub 복사 버튼으로 바로 붙여넣을 수 있습니다.
+> ⭐ 마음에 드는 짤을 발견하셨다면 우측 상단 **Star**를 눌러 즐겨찾기해 두세요!
+>
+> 🎭 각 짤방 아래의 **`PR 코멘트 / 블로그용 Markdown 복사`**를 펼치면 GitHub 복사 버튼으로 바로 붙여넣을 수 있습니다.
 
 </div>
 
@@ -41,7 +43,7 @@
   <img src="./images/01-dev-lifecycle/program-lifecycle-cat.jpg" width="640" alt="프로그램의 완성 과정 (고양이 8컷)" />
 </p>
 
-<p align="center"><sub>`#개발과정` `#유지보수` `#업데이트` `#베타테스트` · 출처: 인터넷 고전 개발밈</sub></p>
+<p align="center"><sub><code>#개발과정</code> <code>#유지보수</code> <code>#업데이트</code> <code>#베타테스트</code> · 출처: 인터넷 고전 개발밈</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -62,7 +64,7 @@
   <img src="./images/01-dev-lifecycle/finish-by-tomorrow.png" width="520" alt="팀장님: &quot;내일까지 그 기능 끝내주세요&quot;" />
 </p>
 
-<p align="center"><sub>`#마감` `#일정` `#야근` `#치타짤` · 출처: r/ProgrammerHumor</sub></p>
+<p align="center"><sub><code>#마감</code> <code>#일정</code> <code>#야근</code> <code>#치타짤</code> · 출처: r/ProgrammerHumor</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -83,7 +85,7 @@
   <img src="./images/01-dev-lifecycle/automation-reality.png" width="460" alt="자동화의 이론과 현실" />
 </p>
 
-<p align="center"><sub>`#자동화` `#xkcd` `#시간절약` `#디버깅` · 출처: xkcd #1319 (CC BY-NC 2.5)</sub></p>
+<p align="center"><sub><code>#자동화</code> <code>#xkcd</code> <code>#시간절약</code> <code>#디버깅</code> · 출처: xkcd #1319 (CC BY-NC 2.5)</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -104,7 +106,7 @@
   <img src="./images/01-dev-lifecycle/client-spec-change.gif" width="440" alt="배포 이틀 전에 고객이 사양을 변경하자고 할 때 (GIF)" />
 </p>
 
-<p align="center"><sub>`#기획변경` `#사양변경` `#마감` `#움짤` · 출처: Luavis/life-of-programmer</sub></p>
+<p align="center"><sub><code>#기획변경</code> <code>#사양변경</code> <code>#마감</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -132,7 +134,7 @@
   <img src="./images/02-coding-debugging/refactor-pingu.png" width="480" alt="코드 깔끔하게 정리했더니 파업하는 프로그램" />
 </p>
 
-<p align="center"><sub>`#리팩토링` `#핑구` `#건들지마세요` `#버그` · 출처: codewithpom/dev-meme</sub></p>
+<p align="center"><sub><code>#리팩토링</code> <code>#핑구</code> <code>#건들지마세요</code> <code>#버그</code> · 출처: codewithpom/dev-meme</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -153,7 +155,7 @@
   <img src="./images/02-coding-debugging/debugging-mystery.png" width="540" alt="디버깅: 탐정·피해자·범인이 모두 나인 추리 게임" />
 </p>
 
-<p align="center"><sub>`#디버깅` `#git-blame` `#추리게임` `#과거의나` · 출처: r/ProgrammerHumor</sub></p>
+<p align="center"><sub><code>#디버깅</code> <code>#git-blame</code> <code>#추리게임</code> <code>#과거의나</code> · 출처: r/ProgrammerHumor</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -174,7 +176,7 @@
   <img src="./images/02-coding-debugging/while-vs-dowhile.png" width="480" alt="while 문과 do...while 문의 완벽한 차이" />
 </p>
 
-<p align="center"><sub>`#반복문` `#while` `#do-while` `#기초` · 출처: r/ProgrammerHumor</sub></p>
+<p align="center"><sub><code>#반복문</code> <code>#while</code> <code>#do-while</code> <code>#기초</code> · 출처: r/ProgrammerHumor</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -195,7 +197,7 @@
   <img src="./images/02-coding-debugging/fix-others-bug.png" width="460" alt="인간이 가장 강력한 전능감을 느끼는 순간" />
 </p>
 
-<p align="center"><sub>`#디버깅` `#전능감` `#코드리뷰` `#사수` · 출처: r/ProgrammerHumor</sub></p>
+<p align="center"><sub><code>#디버깅</code> <code>#전능감</code> <code>#코드리뷰</code> <code>#사수</code> · 출처: r/ProgrammerHumor</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -216,7 +218,7 @@
   <img src="./images/02-coding-debugging/clipboard-horror.png" width="480" alt="잠들기 직전 찾아오는 클립보드 공포" />
 </p>
 
-<p align="center"><sub>`#클립보드` `#복붙` `#공포` `#야근` · 출처: codewithpom/dev-meme</sub></p>
+<p align="center"><sub><code>#클립보드</code> <code>#복붙</code> <code>#공포</code> <code>#야근</code> · 출처: codewithpom/dev-meme</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -237,7 +239,7 @@
   <img src="./images/02-coding-debugging/code-500-vs-50.png" width="480" alt="내가 500줄 짜서 만든 것 vs 유튜버가 50줄로 만든 것" />
 </p>
 
-<p align="center"><sub>`#클린코드` `#유튜버` `#자괴감` `#실력차이` · 출처: codewithpom/dev-meme</sub></p>
+<p align="center"><sub><code>#클린코드</code> <code>#유튜버</code> <code>#자괴감</code> <code>#실력차이</code> · 출처: codewithpom/dev-meme</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -258,7 +260,7 @@
   <img src="./images/02-coding-debugging/semicolon-2hours.gif" width="440" alt="세미콜론 하나 때문에 2시간 헤맨 걸 깨달았을 때 (GIF)" />
 </p>
 
-<p align="center"><sub>`#세미콜론` `#오타` `#디버깅` `#움짤` · 출처: Luavis/life-of-programmer</sub></p>
+<p align="center"><sub><code>#세미콜론</code> <code>#오타</code> <code>#디버깅</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -279,7 +281,7 @@
   <img src="./images/02-coding-debugging/debug-3am.gif" width="440" alt="새벽 3시에 디버깅을 시도하는 모습 (GIF)" />
 </p>
 
-<p align="center"><sub>`#새벽코딩` `#야근` `#디버깅` `#움짤` · 출처: Luavis/life-of-programmer</sub></p>
+<p align="center"><sub><code>#새벽코딩</code> <code>#야근</code> <code>#디버깅</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -307,7 +309,7 @@
   <img src="./images/03-frontend-ux/frontend-vs-backend.png" width="520" alt="프론트엔드 vs 백엔드 현실 고증" />
 </p>
 
-<p align="center"><sub>`#프론트엔드` `#백엔드` `#현실고증` `#서버` · 출처: codewithpom/dev-meme</sub></p>
+<p align="center"><sub><code>#프론트엔드</code> <code>#백엔드</code> <code>#현실고증</code> <code>#서버</code> · 출처: codewithpom/dev-meme</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -328,7 +330,7 @@
   <img src="./images/03-frontend-ux/ui-simple-tollgate.png" width="460" alt="&quot;UI 완전 직관적이라 유저들이 좋아할 거야!&quot; (톨게이트 편)" />
 </p>
 
-<p align="center"><sub>`#UX` `#UI` `#QA` `#사용자테스트` · 출처: r/ProgrammerHumor</sub></p>
+<p align="center"><sub><code>#UX</code> <code>#UI</code> <code>#QA</code> <code>#사용자테스트</code> · 출처: r/ProgrammerHumor</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -349,7 +351,7 @@
   <img src="./images/03-frontend-ux/ui-hold-your-finger.png" width="460" alt="&quot;Hold your finger&quot;를 문자 그대로 이해한 유저" />
 </p>
 
-<p align="center"><sub>`#UX라이팅` `#UI` `#QA` `#사용자` · 출처: codewithpom/dev-meme</sub></p>
+<p align="center"><sub><code>#UX라이팅</code> <code>#UI</code> <code>#QA</code> <code>#사용자</code> · 출처: codewithpom/dev-meme</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -370,7 +372,7 @@
   <img src="./images/03-frontend-ux/dont-pull-push-only.png" width="500" alt="DON'T PULL / PUSH ONLY — 레이아웃 UX 대참사" />
 </p>
 
-<p align="center"><sub>`#UX` `#CSS` `#레이아웃` `#디자인` · 출처: codewithpom/dev-meme</sub></p>
+<p align="center"><sub><code>#UX</code> <code>#CSS</code> <code>#레이아웃</code> <code>#디자인</code> · 출처: codewithpom/dev-meme</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -391,7 +393,7 @@
   <img src="./images/03-frontend-ux/html-js-css-body.png" width="500" alt="HTML · JavaScript · CSS 한 방에 이해하기" />
 </p>
 
-<p align="center"><sub>`#HTML` `#CSS` `#JavaScript` `#프론트엔드` · 출처: 웹 개발 고전 짤</sub></p>
+<p align="center"><sub><code>#HTML</code> <code>#CSS</code> <code>#JavaScript</code> <code>#프론트엔드</code> · 출처: 웹 개발 고전 짤</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -419,7 +421,7 @@
   <img src="./images/04-deploy-git-infra/xkcd-dependency.png" width="380" alt="현대 디지털 인프라를 떠받치는 오픈소스 젠가" />
 </p>
 
-<p align="center"><sub>`#오픈소스` `#의존성` `#인프라` `#xkcd` · 출처: xkcd #2347 (CC BY-NC 2.5)</sub></p>
+<p align="center"><sub><code>#오픈소스</code> <code>#의존성</code> <code>#인프라</code> <code>#xkcd</code> · 출처: xkcd #2347 (CC BY-NC 2.5)</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -440,7 +442,7 @@
   <img src="./images/04-deploy-git-infra/xkcd-git.png" width="380" alt="Git의 원리와 실제 사용법" />
 </p>
 
-<p align="center"><sub>`#Git` `#git-clone` `#충돌` `#xkcd` · 출처: xkcd #1597 (CC BY-NC 2.5)</sub></p>
+<p align="center"><sub><code>#Git</code> <code>#git-clone</code> <code>#충돌</code> <code>#xkcd</code> · 출처: xkcd #1597 (CC BY-NC 2.5)</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -461,7 +463,7 @@
   <img src="./images/04-deploy-git-infra/xkcd-sql-injection.png" width="620" alt="SQL 인젝션의 전설: Little Bobby Tables" />
 </p>
 
-<p align="center"><sub>`#SQL인젝션` `#보안` `#DB` `#xkcd` · 출처: xkcd #327 (CC BY-NC 2.5)</sub></p>
+<p align="center"><sub><code>#SQL인젝션</code> <code>#보안</code> <code>#DB</code> <code>#xkcd</code> · 출처: xkcd #327 (CC BY-NC 2.5)</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -482,7 +484,7 @@
   <img src="./images/04-deploy-git-infra/xkcd-standards.png" width="540" alt="새로운 표준(프레임워크)이 탄생하는 과정" />
 </p>
 
-<p align="center"><sub>`#표준` `#프레임워크` `#생태계` `#xkcd` · 출처: xkcd #927 (CC BY-NC 2.5)</sub></p>
+<p align="center"><sub><code>#표준</code> <code>#프레임워크</code> <code>#생태계</code> <code>#xkcd</code> · 출처: xkcd #927 (CC BY-NC 2.5)</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -503,7 +505,7 @@
   <img src="./images/04-deploy-git-infra/prod-deploy.gif" width="440" alt="실제 프로덕션 환경으로 deploy하는 순간 (GIF)" />
 </p>
 
-<p align="center"><sub>`#배포` `#프로덕션` `#장애` `#움짤` · 출처: Luavis/life-of-programmer</sub></p>
+<p align="center"><sub><code>#배포</code> <code>#프로덕션</code> <code>#장애</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -524,7 +526,7 @@
   <img src="./images/04-deploy-git-infra/no-test-works.gif" width="440" alt="테스트를 거치지 않은 코드가 한 번에 완벽하게 작동할 때 (GIF)" />
 </p>
 
-<p align="center"><sub>`#이게왜되지` `#테스트` `#불안` `#움짤` · 출처: Luavis/life-of-programmer</sub></p>
+<p align="center"><sub><code>#이게왜되지</code> <code>#테스트</code> <code>#불안</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -545,7 +547,7 @@
   <img src="./images/04-deploy-git-infra/friday-to-monday.gif" width="440" alt="금요일엔 완벽히 되던 코드가 월요일에 먹통일 때 (GIF)" />
 </p>
 
-<p align="center"><sub>`#금요일` `#월요일` `#미스터리` `#움짤` · 출처: Luavis/life-of-programmer</sub></p>
+<p align="center"><sub><code>#금요일</code> <code>#월요일</code> <code>#미스터리</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -573,7 +575,7 @@
   <img src="./images/05-dev-life/stackoverflow-yes.png" width="460" alt="&quot;개발자시죠? 스택오버플로우 복붙하는 거 맞죠?&quot;" />
 </p>
 
-<p align="center"><sub>`#스택오버플로우` `#복붙` `#공감` `#개발자` · 출처: codewithpom/dev-meme</sub></p>
+<p align="center"><sub><code>#스택오버플로우</code> <code>#복붙</code> <code>#공감</code> <code>#개발자</code> · 출처: codewithpom/dev-meme</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -594,7 +596,7 @@
   <img src="./images/05-dev-life/read-the-docs-joey.png" width="460" alt="공식 문서 읽어 → 스택오버플로우 답변 복붙" />
 </p>
 
-<p align="center"><sub>`#공식문서` `#RTFM` `#스택오버플로우` `#프렌즈` · 출처: codewithpom/dev-meme</sub></p>
+<p align="center"><sub><code>#공식문서</code> <code>#RTFM</code> <code>#스택오버플로우</code> <code>#프렌즈</code> · 출처: codewithpom/dev-meme</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -615,7 +617,7 @@
   <img src="./images/05-dev-life/xkcd-compiling.png" width="480" alt="합법적으로 농땡이 피우는 1위 변명: &quot;컴파일 중이에요!&quot;" />
 </p>
 
-<p align="center"><sub>`#컴파일` `#빌드` `#농땡이` `#xkcd` · 출처: xkcd #303 (CC BY-NC 2.5)</sub></p>
+<p align="center"><sub><code>#컴파일</code> <code>#빌드</code> <code>#농땡이</code> <code>#xkcd</code> · 출처: xkcd #303 (CC BY-NC 2.5)</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -636,7 +638,7 @@
   <img src="./images/05-dev-life/index-starts-at-0.png" width="480" alt="&quot;넌 내 인생의 1번이야&quot; (속마음: 난 0부터 세지만...)" />
 </p>
 
-<p align="center"><sub>`#인덱스0` `#연애` `#배열` `#개발자유머` · 출처: r/ProgrammerHumor</sub></p>
+<p align="center"><sub><code>#인덱스0</code> <code>#연애</code> <code>#배열</code> <code>#개발자유머</code> · 출처: r/ProgrammerHumor</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -657,7 +659,7 @@
   <img src="./images/05-dev-life/three-beers-binary.png" width="460" alt="프로그래머 3명이 술집에 들어가서 맥주 3잔을 시킬 때" />
 </p>
 
-<p align="center"><sub>`#인덱스0` `#맥주` `#개발자개그` · 출처: r/ProgrammerHumor</sub></p>
+<p align="center"><sub><code>#인덱스0</code> <code>#맥주</code> <code>#개발자개그</code> · 출처: r/ProgrammerHumor</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -678,7 +680,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
   <img src="./images/05-dev-life/java-vs-javascript.png" width="480" alt="Java 개발자에게 JavaScript 포지션 제안하는 리크루터" />
 </p>
 
-<p align="center"><sub>`#Java` `#JavaScript` `#리크루터` `#채용` · 출처: codewithpom/dev-meme</sub></p>
+<p align="center"><sub><code>#Java</code> <code>#JavaScript</code> <code>#리크루터</code> <code>#채용</code> · 출처: codewithpom/dev-meme</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -699,7 +701,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
   <img src="./images/05-dev-life/cpp-in-java.jpg" width="460" alt="&quot;나 Java에서 C++ 써&quot; (캡틴 아메리카 엘리베이터)" />
 </p>
 
-<p align="center"><sub>`#Java` `#C++` `#아재개그` `#마블` · 출처: codewithpom/dev-meme</sub></p>
+<p align="center"><sub><code>#Java</code> <code>#C++</code> <code>#아재개그</code> <code>#마블</code> · 출처: codewithpom/dev-meme</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -720,7 +722,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
   <img src="./images/05-dev-life/alias-please-sudo.png" width="520" alt="예의 바른 개발자의 리눅스 꿀팁: alias please=&quot;sudo&quot;" />
 </p>
 
-<p align="center"><sub>`#Linux` `#sudo` `#터미널` `#꿀팁` · 출처: r/ProgrammerHumor</sub></p>
+<p align="center"><sub><code>#Linux</code> <code>#sudo</code> <code>#터미널</code> <code>#꿀팁</code> · 출처: r/ProgrammerHumor</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -741,7 +743,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
   <img src="./images/05-dev-life/coding-is-practice.png" width="420" alt="&quot;코딩 어쩜 그렇게 잘해? 타고난 재능인가 봐...&quot;" />
 </p>
 
-<p align="center"><sub>`#성장` `#연습` `#공감` `#만화` · 출처: Sarah Andersen 패러디</sub></p>
+<p align="center"><sub><code>#성장</code> <code>#연습</code> <code>#공감</code> <code>#만화</code> · 출처: Sarah Andersen 패러디</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -762,7 +764,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
   <img src="./images/05-dev-life/vr-meeting-lag.png" width="480" alt="최첨단 화상회의의 현실" />
 </p>
 
-<p align="center"><sub>`#재택근무` `#화상회의` `#회의` `#CommitStrip` · 출처: CommitStrip</sub></p>
+<p align="center"><sub><code>#재택근무</code> <code>#화상회의</code> <code>#회의</code> <code>#CommitStrip</code> · 출처: CommitStrip</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -783,7 +785,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
   <img src="./images/05-dev-life/pm-watching-monitor.gif" width="440" alt="PM이 갑자기 내 모니터를 쳐다볼 때 (GIF)" />
 </p>
 
-<p align="center"><sub>`#PM` `#월급루팡` `#AltTab` `#움짤` · 출처: Luavis/life-of-programmer</sub></p>
+<p align="center"><sub><code>#PM</code> <code>#월급루팡</code> <code>#AltTab</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
@@ -804,7 +806,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
   <img src="./images/05-dev-life/demo-no-one-noticed.gif" width="440" alt="발표 도중 아무도 버그를 눈치채지 못했을 때 (GIF)" />
 </p>
 
-<p align="center"><sub>`#시연` `#발표` `#버그` `#움짤` · 출처: Luavis/life-of-programmer</sub></p>
+<p align="center"><sub><code>#시연</code> <code>#발표</code> <code>#버그</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
 
 <details>
 <summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>

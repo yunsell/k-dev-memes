@@ -57,16 +57,15 @@ lines.push(``);
 lines.push(`**PR 리뷰, 슬랙, 발표 자료, 야근 중 현타 올 때 바로 꺼내 쓰는 개발자 밈 모음집**`);
 lines.push(``);
 lines.push(
-  `![Total Memes](https://img.shields.io/badge/총_짤방-${memes.length}개-blue?style=for-the-badge) ` +
-    `![Static](https://img.shields.io/badge/만화·이미지-${staticCount}개-emerald?style=for-the-badge) ` +
-    `![GIF](https://img.shields.io/badge/상황별_움짤-${gifCount}개-orange?style=for-the-badge) ` +
-    `![PRs Welcome](https://img.shields.io/badge/PR_제보-환영-brightgreen?style=for-the-badge)`
+  `![Total Memes](https://img.shields.io/badge/총_짤방-${memes.length}개-007acc?style=for-the-badge) ` +
+    `![Static](https://img.shields.io/badge/만화·이미지-${staticCount}개-10b981?style=for-the-badge) ` +
+    `![GIF](https://img.shields.io/badge/상황별_움짤-${gifCount}개-f59e0b?style=for-the-badge) ` +
+    `![PRs Welcome](https://img.shields.io/badge/PR_제보-환영-2ea44f?style=for-the-badge)`
 );
 lines.push(``);
-lines.push(
-  `> ⭐ 마음에 드는 짤을 발견하셨다면 우측 상단 **Star**를 눌러 즐겨찾기해 두세요!<br/>` +
-    `> 🎭 각 짤방 아래의 **\`PR 코멘트 / 슬랙용 Markdown 복사\`**를 펼치면 GitHub 복사 버튼으로 바로 붙여넣을 수 있습니다.`
-);
+lines.push(`> ⭐ 마음에 드는 짤을 발견하셨다면 우측 상단 **Star**를 눌러 즐겨찾기해 두세요!`);
+lines.push(`>`);
+lines.push(`> 🎭 각 짤방 아래의 **\`PR 코멘트 / 블로그용 Markdown 복사\`**를 펼치면 GitHub 복사 버튼으로 바로 붙여넣을 수 있습니다.`);
 lines.push(``);
 lines.push(`</div>`);
 lines.push(``);
@@ -104,7 +103,7 @@ for (const cat of categories) {
   for (const m of items) {
     const rawUrl = `${rawBase}/${m.path}`;
     const width = m.width ?? 500;
-    const tagBadges = (m.tags ?? []).map((t) => `\`#${t}\``).join(' ');
+    const tagBadges = (m.tags ?? []).map((t) => `<code>#${t}</code>`).join(' ');
 
     lines.push(`### ${m.title}`);
     lines.push(``);
