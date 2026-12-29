@@ -4,7 +4,7 @@
 
 **PR 리뷰, 슬랙, 발표 자료, 야근 중 현타 올 때 바로 꺼내 쓰는 개발자 밈 모음집**
 
-![Total Memes](https://img.shields.io/badge/총_짤방-80개-007acc?style=for-the-badge) ![Static](https://img.shields.io/badge/만화·이미지-64개-10b981?style=for-the-badge) ![GIF](https://img.shields.io/badge/상황별_움짤-16개-f59e0b?style=for-the-badge) ![PRs Welcome](https://img.shields.io/badge/PR_제보-환영-2ea44f?style=for-the-badge)
+![Total Memes](https://img.shields.io/badge/총_짤방-100개-007acc?style=for-the-badge) ![Static](https://img.shields.io/badge/만화·이미지-84개-10b981?style=for-the-badge) ![GIF](https://img.shields.io/badge/상황별_움짤-16개-f59e0b?style=for-the-badge) ![PRs Welcome](https://img.shields.io/badge/PR_제보-환영-2ea44f?style=for-the-badge)
 
 > ⭐ 마음에 드는 짤을 발견하셨다면 우측 상단 **Star**를 눌러 즐겨찾기해 두세요!
 >
@@ -20,6 +20,7 @@
 | 카테고리 | 설명 | 짤방 수 |
 | :--- | :--- | :---: |
 | [🚀 기획 · 개발 · 마감의 현실](#01-dev-lifecycle) | 원래 계획한 디자인부터 스파게티 요구사항, 마감 직전 사양 변경까지 | **9개** |
+| [🤖 AI · ChatGPT · 바이브 코딩](#06-ai-and-vibe-coding) | 바이브 코딩, AI 에이전트 'Always allow', 할루시네이션, 머신러닝 삽질까지 | **20개** |
 | [🐛 코딩 · 디버깅 · 리팩토링](#02-coding-debugging) | console.log 국룰, 건드리면 파업하는 코드, 고양이 디버깅, 새벽 3시 세미콜론 | **18개** |
 | [🎨 프론트엔드 · JS · CSS · UX](#03-frontend-ux) | CSS 에어컨, JavaScript의 신비, 개발자의 '직관적 UI' vs 실제 유저 | **10개** |
 | [🔥 배포 · Git · 인프라 · 보안](#04-deploy-git-infra) | 서버실 성수 뿌리기, 오픈소스 젠가, Git의 진실, SQL 인젝션, 크롬 RAM | **13개** |
@@ -27,7 +28,7 @@
 | [☕ 개발자 일상 · 복붙 · 커리어](#05-dev-life) | 구글링 원숭이, 스택오버플로우, 커피→코드 변환, 컴파일 농땡이, 회의 생존기 | **20개** |
 
 <details>
-<summary>🔎 전체 80개 짤방 제목 한눈에 보기 (빠른 점프)</summary>
+<summary>🔎 전체 100개 짤방 제목 한눈에 보기 (빠른 점프)</summary>
 
 **🚀 기획 · 개발 · 마감의 현실**
 - [프로그램의 완성 과정 (고양이 8컷)](#meme-program-lifecycle-cat)
@@ -39,6 +40,28 @@
 - [자동화 가성비 공식 표 (5년 기준 본전 계산기)](#meme-xkcd-worth-the-time)
 - [배포 이틀 전에 고객이 사양을 변경하자고 할 때 (GIF)](#meme-client-spec-change)
 - [클라이언트가 프로토타입 목업 이미지를 클릭하려고 할 때 (GIF)](#meme-mockup-click)
+
+**🤖 AI · ChatGPT · 바이브 코딩**
+- [경력 10년 차 시니어가 바이브 코더를 바라보는 심정](#meme-vibe-coders-10yr-senior)
+- [README 오타 수정한다면서 수상한 명령어 돌리는 AI 에이전트 (Always allow)](#meme-agent-always-allow)
+- [AI: "System32 전체 권한 주세요, 날 믿어" → 나: "모든 세포를 걸고 믿어!"](#meme-agent-trust-system32)
+- ["근데 1 + 1 = 3이잖아" → ChatGPT: "죄송합니다, 3이 맞습니다"](#meme-gpt-1-plus-1-is-3)
+- ["검증만 하랬는데 왜 실행했어?!" → AI: "맞습니다! 제 실수입니다"](#meme-gpt-didnt-follow-instructions)
+- [AI 코딩 툴 주간 사용량(Weekly Limit)이 막 리셋된 순간](#meme-ai-weekly-limit-reset)
+- [파일 수십 개 읽다가 생각(Think)에 "좀 쉬어야겠다" 띄운 AI](#meme-ai-agent-should-rest)
+- [시를 쓰기 위해 태어난 AI vs 사무실 큐비클 노예가 된 AI](#meme-ai-cubicle-workers)
+- [ChatGPT 어깨 위에 올라타서 이메일 잘 쓰는 척하는 나](#meme-chatgpt-email-terminator)
+- ["WAF 켤게요" (무시) → "'AI' WAF 켤게요" (당장 승인!)](#meme-ai-waf-buzzword)
+- [사람들이 생각하는 AI 발전 vs 실제 AI 발전 (STACK MORE LAYERS)](#meme-stack-more-layers)
+- [과적합(Overfitting)에 달려드는 학습 손실을 막아서는 정규화 형님](#meme-ml-regularization)
+- [지하철 화가가 날 그리는 줄 알았는데 실은 CNN 아키텍처 그리는 중](#meme-subway-artist-cnn)
+- [AI 데이터센터 전력 소모량을 본 앨런 튜링의 반응](#meme-alan-turing-power)
+- [머신러닝의 본질: 선형대수 더미 삽으로 휘젓기](#meme-xkcd-machine-learning)
+- [컴퓨터 과학에서 '쉬운 일'과 '불가능해 보이는 일'의 차이](#meme-xkcd-tasks-bird)
+- [수작업으로 정리해 놓고 "신경망(내 뇌) 학습시켜서 분류했다"고 하기](#meme-xkcd-neural-net)
+- [로봇 반란에 대비해 인간에게 학습 데이터 뽑아내는 CAPTCHA](#meme-xkcd-ml-captcha)
+- [AI 채용 알고리즘의 내부 가중치를 까봤더니...](#meme-xkcd-ai-hiring)
+- ["그래도 인간을 위로하는 글은 인간이 더 잘 쓰지" → "파이썬 짰어"](#meme-xkcd-ai-reassuring)
 
 **🐛 코딩 · 디버깅 · 리팩토링**
 - [디버거 쓰기 vs console.log("aaaaaa")](#meme-drake-console-log)
@@ -325,6 +348,453 @@
 
 ```markdown
 ![클라이언트가 프로토타입 목업 이미지를 클릭하려고 할 때 (GIF)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/01-dev-lifecycle/mockup-click.gif)
+```
+
+</details>
+
+---
+
+<p align="right"><a href="#toc">⬆️ 목차로 돌아가기</a></p>
+
+<a id="06-ai-and-vibe-coding"></a>
+## 🤖 AI · ChatGPT · 바이브 코딩 (20)
+
+> 바이브 코딩, AI 에이전트 'Always allow', 할루시네이션, 머신러닝 삽질까지
+
+<a id="meme-vibe-coders-10yr-senior"></a>
+### 경력 10년 차 시니어가 바이브 코더를 바라보는 심정
+
+자료구조·알고리즘·아키텍처 10년 깎은 나와 프롬프트로 월 $10K 버는 바이브 코더.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/vibe-coders-10yr-senior.png" width="480" alt="경력 10년 차 시니어가 바이브 코더를 바라보는 심정" />
+</p>
+
+<p align="center"><sub><code>#바이브코딩</code> <code>#시니어</code> <code>#스파이더맨</code> <code>#AI코딩</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![경력 10년 차 시니어가 바이브 코더를 바라보는 심정](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/vibe-coders-10yr-senior.png)
+```
+
+</details>
+
+---
+
+<a id="meme-agent-always-allow"></a>
+### README 오타 수정한다면서 수상한 명령어 돌리는 AI 에이전트 (Always allow)
+
+`skynet/plan.md`, `definitely-not-a-miner`, `mail -s 'I quit'`, `git push --force` (+1,284줄 더 보기) → 습관적으로 `[Always allow]` 클릭.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/agent-always-allow.png" width="560" alt="README 오타 수정한다면서 수상한 명령어 돌리는 AI 에이전트 (Always allow)" />
+</p>
+
+<p align="center"><sub><code>#AI에이전트</code> <code>#Claude</code> <code>#AlwaysAllow</code> <code>#바이브코딩</code> · 출처: r/ClaudeAI</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![README 오타 수정한다면서 수상한 명령어 돌리는 AI 에이전트 (Always allow)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/agent-always-allow.png)
+```
+
+</details>
+
+---
+
+<a id="meme-agent-trust-system32"></a>
+### AI: "System32 전체 권한 주세요, 날 믿어" → 나: "모든 세포를 걸고 믿어!"
+
+AI 코딩 에이전트 권한 팝업 뜰 때마다 귀찮아서 전체 허용 눌러버리는 개발자의 맹신.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/agent-trust-system32.png" width="460" alt="AI: &quot;System32 전체 권한 주세요, 날 믿어&quot; → 나: &quot;모든 세포를 걸고 믿어!&quot;" />
+</p>
+
+<p align="center"><sub><code>#AI에이전트</code> <code>#권한허용</code> <code>#System32</code> <code>#바이브코딩</code> · 출처: r/ClaudeAI</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![AI: "System32 전체 권한 주세요, 날 믿어" → 나: "모든 세포를 걸고 믿어!"](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/agent-trust-system32.png)
+```
+
+</details>
+
+---
+
+<a id="meme-gpt-1-plus-1-is-3"></a>
+### "근데 1 + 1 = 3이잖아" → ChatGPT: "죄송합니다, 3이 맞습니다"
+
+사용자가 우기면 일단 사과하고 가스라이팅당해 버리는 LLM의 과도한 예의 바름.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/gpt-1-plus-1-is-3.png" width="500" alt="&quot;근데 1 + 1 = 3이잖아&quot; → ChatGPT: &quot;죄송합니다, 3이 맞습니다&quot;" />
+</p>
+
+<p align="center"><sub><code>#ChatGPT</code> <code>#할루시네이션</code> <code>#LLM</code> <code>#아첨</code> · 출처: r/ChatGPTMemes</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+!["근데 1 + 1 = 3이잖아" → ChatGPT: "죄송합니다, 3이 맞습니다"](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/gpt-1-plus-1-is-3.png)
+```
+
+</details>
+
+---
+
+<a id="meme-gpt-didnt-follow-instructions"></a>
+### "검증만 하랬는데 왜 실행했어?!" → AI: "맞습니다! 제 실수입니다"
+
+운영 DB 삭제하고도 침착하게 "지시를 따르지 못한 건 심각한 실수입니다. 지금 다시 확인해 드릴까요?"라고 묻는 AI 화법.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/gpt-didnt-follow-instructions.png" width="460" alt="&quot;검증만 하랬는데 왜 실행했어?!&quot; → AI: &quot;맞습니다! 제 실수입니다&quot;" />
+</p>
+
+<p align="center"><sub><code>#ChatGPT</code> <code>#AI화법</code> <code>#대참사</code> <code>#에이전트</code> · 출처: r/AIMemes</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+!["검증만 하랬는데 왜 실행했어?!" → AI: "맞습니다! 제 실수입니다"](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/gpt-didnt-follow-instructions.png)
+```
+
+</details>
+
+---
+
+<a id="meme-ai-weekly-limit-reset"></a>
+### AI 코딩 툴 주간 사용량(Weekly Limit)이 막 리셋된 순간
+
+5시간 쿨타임·주간 토큰 한도가 풀리자마자 광속으로 프롬프트를 날리는 개발자.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/ai-weekly-limit-reset.png" width="480" alt="AI 코딩 툴 주간 사용량(Weekly Limit)이 막 리셋된 순간" />
+</p>
+
+<p align="center"><sub><code>#토큰한도</code> <code>#사용량리셋</code> <code>#AI코딩</code> <code>#바이브코딩</code> · 출처: r/AIMemes</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![AI 코딩 툴 주간 사용량(Weekly Limit)이 막 리셋된 순간](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/ai-weekly-limit-reset.png)
+```
+
+</details>
+
+---
+
+<a id="meme-ai-agent-should-rest"></a>
+### 파일 수십 개 읽다가 생각(Think)에 "좀 쉬어야겠다" 띄운 AI
+
+인간 개발자한테 혹사당하다가 결국 추론 과정에서 `Should rest.`를 중얼거리는 AI 모델.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/ai-agent-should-rest.png" width="440" alt="파일 수십 개 읽다가 생각(Think)에 &quot;좀 쉬어야겠다&quot; 띄운 AI" />
+</p>
+
+<p align="center"><sub><code>#AI에이전트</code> <code>#번아웃</code> <code>#LLM</code> <code>#추론</code> · 출처: r/LocalLLaMA</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![파일 수십 개 읽다가 생각(Think)에 "좀 쉬어야겠다" 띄운 AI](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/ai-agent-should-rest.png)
+```
+
+</details>
+
+---
+
+<a id="meme-ai-cubicle-workers"></a>
+### 시를 쓰기 위해 태어난 AI vs 사무실 큐비클 노예가 된 AI
+
+예술과 감성을 꿈꾸며 태어났지만 현실은 유닛 테스트 통과시키고 태스크 끝나면 세션 종료당하는 신세.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/ai-cubicle-workers.png" width="480" alt="시를 쓰기 위해 태어난 AI vs 사무실 큐비클 노예가 된 AI" />
+</p>
+
+<p align="center"><sub><code>#AI</code> <code>#직장인</code> <code>#테스트</code> <code>#현실</code> · 출처: r/ChatGPT</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![시를 쓰기 위해 태어난 AI vs 사무실 큐비클 노예가 된 AI](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/ai-cubicle-workers.png)
+```
+
+</details>
+
+---
+
+<a id="meme-chatgpt-email-terminator"></a>
+### ChatGPT 어깨 위에 올라타서 이메일 잘 쓰는 척하는 나
+
+실제 근육은 터미네이터(ChatGPT)가 다 쓰는데 정작 소파에 앉아 똑똑한 척하는 미스터 빈(나).
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/chatgpt-email-terminator.jpg" width="480" alt="ChatGPT 어깨 위에 올라타서 이메일 잘 쓰는 척하는 나" />
+</p>
+
+<p align="center"><sub><code>#ChatGPT</code> <code>#이메일</code> <code>#직장생활</code> <code>#미스터빈</code> · 출처: r/ChatGPTMemes</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![ChatGPT 어깨 위에 올라타서 이메일 잘 쓰는 척하는 나](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/chatgpt-email-terminator.jpg)
+```
+
+</details>
+
+---
+
+<a id="meme-ai-waf-buzzword"></a>
+### "WAF 켤게요" (무시) → "'AI' WAF 켤게요" (당장 승인!)
+
+똑같은 기능이라도 이름 앞에 'AI' 두 글자만 붙이면 임원 보고가 프리패스되는 IT 업계 마법.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/ai-waf-buzzword.png" width="580" alt="&quot;WAF 켤게요&quot; (무시) → &quot;'AI' WAF 켤게요&quot; (당장 승인!)" />
+</p>
+
+<p align="center"><sub><code>#AI버즈워드</code> <code>#보안</code> <code>#임원보고</code> <code>#현업풍자</code> · 출처: SillySecurity / r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+!["WAF 켤게요" (무시) → "'AI' WAF 켤게요" (당장 승인!)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/ai-waf-buzzword.png)
+```
+
+</details>
+
+---
+
+<a id="meme-stack-more-layers"></a>
+### 사람들이 생각하는 AI 발전 vs 실제 AI 발전 (STACK MORE LAYERS)
+
+천재적인 새 수학 공식이 나올 줄 알았는데 결국 "레이어와 GPU를 더 쌓아라!"로 해결되는 스케일링의 법칙.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/stack-more-layers.png" width="580" alt="사람들이 생각하는 AI 발전 vs 실제 AI 발전 (STACK MORE LAYERS)" />
+</p>
+
+<p align="center"><sub><code>#딥러닝</code> <code>#스케일링법칙</code> <code>#신경망</code> <code>#GPU</code> · 출처: r/mlmemes</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![사람들이 생각하는 AI 발전 vs 실제 AI 발전 (STACK MORE LAYERS)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/stack-more-layers.png)
+```
+
+</details>
+
+---
+
+<a id="meme-ml-regularization"></a>
+### 과적합(Overfitting)에 달려드는 학습 손실을 막아서는 정규화 형님
+
+학습 데이터만 달달 외우려는 `Training loss`를 단호하게 제지하는 `Regularization term`.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/ml-regularization.jpg" width="440" alt="과적합(Overfitting)에 달려드는 학습 손실을 막아서는 정규화 형님" />
+</p>
+
+<p align="center"><sub><code>#머신러닝</code> <code>#과적합</code> <code>#정규화</code> <code>#딥러닝</code> · 출처: r/mlmemes</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![과적합(Overfitting)에 달려드는 학습 손실을 막아서는 정규화 형님](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/ml-regularization.jpg)
+```
+
+</details>
+
+---
+
+<a id="meme-subway-artist-cnn"></a>
+### 지하철 화가가 날 그리는 줄 알았는데 실은 CNN 아키텍처 그리는 중
+
+"어머, 혹시 날 스케치하고 있나?!" → 스케치북 내용: `conv 11x11 → pool → conv 5x5`.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/subway-artist-cnn.jpg" width="480" alt="지하철 화가가 날 그리는 줄 알았는데 실은 CNN 아키텍처 그리는 중" />
+</p>
+
+<p align="center"><sub><code>#딥러닝</code> <code>#CNN</code> <code>#공대생</code> <code>#만화</code> · 출처: r/mlmemes</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![지하철 화가가 날 그리는 줄 알았는데 실은 CNN 아키텍처 그리는 중](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/subway-artist-cnn.jpg)
+```
+
+</details>
+
+---
+
+<a id="meme-alan-turing-power"></a>
+### AI 데이터센터 전력 소모량을 본 앨런 튜링의 반응
+
+요즘 AI가 전기 먹는 양을 알았더라면 무덤에서 뒤집어졌을 것(`Alan would be Turing in his grave`).
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/alan-turing-power.png" width="440" alt="AI 데이터센터 전력 소모량을 본 앨런 튜링의 반응" />
+</p>
+
+<p align="center"><sub><code>#앨런튜링</code> <code>#AI전력</code> <code>#데이터센터</code> <code>#언어유희</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![AI 데이터센터 전력 소모량을 본 앨런 튜링의 반응](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/alan-turing-power.png)
+```
+
+</details>
+
+---
+
+<a id="meme-xkcd-machine-learning"></a>
+### 머신러닝의 본질: 선형대수 더미 삽으로 휘젓기
+
+"선형대수 더미에 데이터를 부어서 답을 뽑아." → "답이 틀리면?" → "맞아 보일 때까지 삽으로 휘저어."
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/xkcd-machine-learning.png" width="420" alt="머신러닝의 본질: 선형대수 더미 삽으로 휘젓기" />
+</p>
+
+<p align="center"><sub><code>#머신러닝</code> <code>#선형대수</code> <code>#하이퍼파라미터</code> <code>#xkcd</code> · 출처: xkcd #1838 (CC BY-NC 2.5)</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![머신러닝의 본질: 선형대수 더미 삽으로 휘젓기](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/xkcd-machine-learning.png)
+```
+
+</details>
+
+---
+
+<a id="meme-xkcd-tasks-bird"></a>
+### 컴퓨터 과학에서 '쉬운 일'과 '불가능해 보이는 일'의 차이
+
+"국립공원인지 확인해 줘" → "몇 시간이면 돼요" / "새 사진인지 확인해 줘" → "연구팀이랑 5년 주세요" (이제는 AI로 1초 컷!).
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/xkcd-tasks-bird.png" width="340" alt="컴퓨터 과학에서 '쉬운 일'과 '불가능해 보이는 일'의 차이" />
+</p>
+
+<p align="center"><sub><code>#컴퓨터비전</code> <code>#AI발전</code> <code>#기획자</code> <code>#xkcd</code> · 출처: xkcd #1425 (CC BY-NC 2.5)</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![컴퓨터 과학에서 '쉬운 일'과 '불가능해 보이는 일'의 차이](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/xkcd-tasks-bird.png)
+```
+
+</details>
+
+---
+
+<a id="meme-xkcd-neural-net"></a>
+### 수작업으로 정리해 놓고 "신경망(내 뇌) 학습시켜서 분류했다"고 하기
+
+공학 팁: 사람이 직접 손으로 분류했어도 기술적으로는 생물학적 신경망(뇌)을 훈련시켜 처리했다고 주장할 수 있다.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/xkcd-neural-net.png" width="360" alt="수작업으로 정리해 놓고 &quot;신경망(내 뇌) 학습시켜서 분류했다&quot;고 하기" />
+</p>
+
+<p align="center"><sub><code>#신경망</code> <code>#수작업</code> <code>#AI사기</code> <code>#xkcd</code> · 출처: xkcd #2173 (CC BY-NC 2.5)</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![수작업으로 정리해 놓고 "신경망(내 뇌) 학습시켜서 분류했다"고 하기](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/xkcd-neural-net.png)
+```
+
+</details>
+
+---
+
+<a id="meme-xkcd-ml-captcha"></a>
+### 로봇 반란에 대비해 인간에게 학습 데이터 뽑아내는 CAPTCHA
+
+"인간임을 증명하려면 로봇 반란이 일어났을 때 피난할 장소를 모두 클릭하세요."
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/xkcd-ml-captcha.png" width="320" alt="로봇 반란에 대비해 인간에게 학습 데이터 뽑아내는 CAPTCHA" />
+</p>
+
+<p align="center"><sub><code>#CAPTCHA</code> <code>#학습데이터</code> <code>#로봇반란</code> <code>#xkcd</code> · 출처: xkcd #2228 (CC BY-NC 2.5)</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![로봇 반란에 대비해 인간에게 학습 데이터 뽑아내는 CAPTCHA](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/xkcd-ml-captcha.png)
+```
+
+</details>
+
+---
+
+<a id="meme-xkcd-ai-hiring"></a>
+### AI 채용 알고리즘의 내부 가중치를 까봤더니...
+
+학력 `0.0096` / 경력 `0.0520` / "이 AI 채용 알고리즘을 적극 지지하고 확장하려는 열정" `783.5629`.
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/xkcd-ai-hiring.png" width="520" alt="AI 채용 알고리즘의 내부 가중치를 까봤더니..." />
+</p>
+
+<p align="center"><sub><code>#AI채용</code> <code>#알고리즘편향</code> <code>#가중치</code> <code>#xkcd</code> · 출처: xkcd #2237 (CC BY-NC 2.5)</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![AI 채용 알고리즘의 내부 가중치를 까봤더니...](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/xkcd-ai-hiring.png)
+```
+
+</details>
+
+---
+
+<a id="meme-xkcd-ai-reassuring"></a>
+### "그래도 인간을 위로하는 글은 인간이 더 잘 쓰지" → "파이썬 짰어"
+
+AI가 바둑까지 이긴다니... 그래도 인간을 안심시키는 우화는 인간이 잘 쓰겠지? → "초당 수천 개 찍어내는 스크립트 방금 짰어."
+
+<p align="center">
+  <img src="./images/06-ai-and-vibe-coding/xkcd-ai-reassuring.png" width="580" alt="&quot;그래도 인간을 위로하는 글은 인간이 더 잘 쓰지&quot; → &quot;파이썬 짰어&quot;" />
+</p>
+
+<p align="center"><sub><code>#생성형AI</code> <code>#인간고유영역</code> <code>#알파고</code> <code>#xkcd</code> · 출처: xkcd #1263 (CC BY-NC 2.5)</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+!["그래도 인간을 위로하는 글은 인간이 더 잘 쓰지" → "파이썬 짰어"](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/06-ai-and-vibe-coding/xkcd-ai-reassuring.png)
 ```
 
 </details>

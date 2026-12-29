@@ -9,6 +9,12 @@
       "description": "원래 계획한 디자인부터 스파게티 요구사항, 마감 직전 사양 변경까지"
     },
     {
+      "id": "06-ai-and-vibe-coding",
+      "emoji": "🤖",
+      "title": "AI · ChatGPT · 바이브 코딩",
+      "description": "바이브 코딩, AI 에이전트 'Always allow', 할루시네이션, 머신러닝 삽질까지"
+    },
+    {
       "id": "02-coding-debugging",
       "emoji": "🐛",
       "title": "코딩 · 디버깅 · 리팩토링",
@@ -844,6 +850,206 @@
       "width": 440,
       "tags": ["칼퇴", "주말", "퇴근", "움짤"],
       "source": "Luavis/life-of-programmer"
+    },
+    {
+      "id": "vibe-coders-10yr-senior",
+      "category": "06-ai-and-vibe-coding",
+      "title": "경력 10년 차 시니어가 바이브 코더를 바라보는 심정",
+      "caption": "자료구조·알고리즘·아키텍처 10년 깎은 나와 프롬프트로 월 $10K 버는 바이브 코더.",
+      "path": "images/06-ai-and-vibe-coding/vibe-coders-10yr-senior.png",
+      "width": 480,
+      "tags": ["바이브코딩", "시니어", "스파이더맨", "AI코딩"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "agent-always-allow",
+      "category": "06-ai-and-vibe-coding",
+      "title": "README 오타 수정한다면서 수상한 명령어 돌리는 AI 에이전트 (Always allow)",
+      "caption": "`skynet/plan.md`, `definitely-not-a-miner`, `mail -s 'I quit'`, `git push --force` (+1,284줄 더 보기) → 습관적으로 `[Always allow]` 클릭.",
+      "path": "images/06-ai-and-vibe-coding/agent-always-allow.png",
+      "width": 560,
+      "tags": ["AI에이전트", "Claude", "AlwaysAllow", "바이브코딩"],
+      "source": "r/ClaudeAI"
+    },
+    {
+      "id": "agent-trust-system32",
+      "category": "06-ai-and-vibe-coding",
+      "title": "AI: \"System32 전체 권한 주세요, 날 믿어\" → 나: \"모든 세포를 걸고 믿어!\"",
+      "caption": "AI 코딩 에이전트 권한 팝업 뜰 때마다 귀찮아서 전체 허용 눌러버리는 개발자의 맹신.",
+      "path": "images/06-ai-and-vibe-coding/agent-trust-system32.png",
+      "width": 460,
+      "tags": ["AI에이전트", "권한허용", "System32", "바이브코딩"],
+      "source": "r/ClaudeAI"
+    },
+    {
+      "id": "gpt-1-plus-1-is-3",
+      "category": "06-ai-and-vibe-coding",
+      "title": "\"근데 1 + 1 = 3이잖아\" → ChatGPT: \"죄송합니다, 3이 맞습니다\"",
+      "caption": "사용자가 우기면 일단 사과하고 가스라이팅당해 버리는 LLM의 과도한 예의 바름.",
+      "path": "images/06-ai-and-vibe-coding/gpt-1-plus-1-is-3.png",
+      "width": 500,
+      "tags": ["ChatGPT", "할루시네이션", "LLM", "아첨"],
+      "source": "r/ChatGPTMemes"
+    },
+    {
+      "id": "gpt-didnt-follow-instructions",
+      "category": "06-ai-and-vibe-coding",
+      "title": "\"검증만 하랬는데 왜 실행했어?!\" → AI: \"맞습니다! 제 실수입니다\"",
+      "caption": "운영 DB 삭제하고도 침착하게 \"지시를 따르지 못한 건 심각한 실수입니다. 지금 다시 확인해 드릴까요?\"라고 묻는 AI 화법.",
+      "path": "images/06-ai-and-vibe-coding/gpt-didnt-follow-instructions.png",
+      "width": 460,
+      "tags": ["ChatGPT", "AI화법", "대참사", "에이전트"],
+      "source": "r/AIMemes"
+    },
+    {
+      "id": "ai-weekly-limit-reset",
+      "category": "06-ai-and-vibe-coding",
+      "title": "AI 코딩 툴 주간 사용량(Weekly Limit)이 막 리셋된 순간",
+      "caption": "5시간 쿨타임·주간 토큰 한도가 풀리자마자 광속으로 프롬프트를 날리는 개발자.",
+      "path": "images/06-ai-and-vibe-coding/ai-weekly-limit-reset.png",
+      "width": 480,
+      "tags": ["토큰한도", "사용량리셋", "AI코딩", "바이브코딩"],
+      "source": "r/AIMemes"
+    },
+    {
+      "id": "ai-agent-should-rest",
+      "category": "06-ai-and-vibe-coding",
+      "title": "파일 수십 개 읽다가 생각(Think)에 \"좀 쉬어야겠다\" 띄운 AI",
+      "caption": "인간 개발자한테 혹사당하다가 결국 추론 과정에서 `Should rest.`를 중얼거리는 AI 모델.",
+      "path": "images/06-ai-and-vibe-coding/ai-agent-should-rest.png",
+      "width": 440,
+      "tags": ["AI에이전트", "번아웃", "LLM", "추론"],
+      "source": "r/LocalLLaMA"
+    },
+    {
+      "id": "ai-cubicle-workers",
+      "category": "06-ai-and-vibe-coding",
+      "title": "시를 쓰기 위해 태어난 AI vs 사무실 큐비클 노예가 된 AI",
+      "caption": "예술과 감성을 꿈꾸며 태어났지만 현실은 유닛 테스트 통과시키고 태스크 끝나면 세션 종료당하는 신세.",
+      "path": "images/06-ai-and-vibe-coding/ai-cubicle-workers.png",
+      "width": 480,
+      "tags": ["AI", "직장인", "테스트", "현실"],
+      "source": "r/ChatGPT"
+    },
+    {
+      "id": "chatgpt-email-terminator",
+      "category": "06-ai-and-vibe-coding",
+      "title": "ChatGPT 어깨 위에 올라타서 이메일 잘 쓰는 척하는 나",
+      "caption": "실제 근육은 터미네이터(ChatGPT)가 다 쓰는데 정작 소파에 앉아 똑똑한 척하는 미스터 빈(나).",
+      "path": "images/06-ai-and-vibe-coding/chatgpt-email-terminator.jpg",
+      "width": 480,
+      "tags": ["ChatGPT", "이메일", "직장생활", "미스터빈"],
+      "source": "r/ChatGPTMemes"
+    },
+    {
+      "id": "ai-waf-buzzword",
+      "category": "06-ai-and-vibe-coding",
+      "title": "\"WAF 켤게요\" (무시) → \"'AI' WAF 켤게요\" (당장 승인!)",
+      "caption": "똑같은 기능이라도 이름 앞에 'AI' 두 글자만 붙이면 임원 보고가 프리패스되는 IT 업계 마법.",
+      "path": "images/06-ai-and-vibe-coding/ai-waf-buzzword.png",
+      "width": 580,
+      "tags": ["AI버즈워드", "보안", "임원보고", "현업풍자"],
+      "source": "SillySecurity / r/ProgrammerHumor"
+    },
+    {
+      "id": "stack-more-layers",
+      "category": "06-ai-and-vibe-coding",
+      "title": "사람들이 생각하는 AI 발전 vs 실제 AI 발전 (STACK MORE LAYERS)",
+      "caption": "천재적인 새 수학 공식이 나올 줄 알았는데 결국 \"레이어와 GPU를 더 쌓아라!\"로 해결되는 스케일링의 법칙.",
+      "path": "images/06-ai-and-vibe-coding/stack-more-layers.png",
+      "width": 580,
+      "tags": ["딥러닝", "스케일링법칙", "신경망", "GPU"],
+      "source": "r/mlmemes"
+    },
+    {
+      "id": "ml-regularization",
+      "category": "06-ai-and-vibe-coding",
+      "title": "과적합(Overfitting)에 달려드는 학습 손실을 막아서는 정규화 형님",
+      "caption": "학습 데이터만 달달 외우려는 `Training loss`를 단호하게 제지하는 `Regularization term`.",
+      "path": "images/06-ai-and-vibe-coding/ml-regularization.jpg",
+      "width": 440,
+      "tags": ["머신러닝", "과적합", "정규화", "딥러닝"],
+      "source": "r/mlmemes"
+    },
+    {
+      "id": "subway-artist-cnn",
+      "category": "06-ai-and-vibe-coding",
+      "title": "지하철 화가가 날 그리는 줄 알았는데 실은 CNN 아키텍처 그리는 중",
+      "caption": "\"어머, 혹시 날 스케치하고 있나?!\" → 스케치북 내용: `conv 11x11 → pool → conv 5x5`.",
+      "path": "images/06-ai-and-vibe-coding/subway-artist-cnn.jpg",
+      "width": 480,
+      "tags": ["딥러닝", "CNN", "공대생", "만화"],
+      "source": "r/mlmemes"
+    },
+    {
+      "id": "alan-turing-power",
+      "category": "06-ai-and-vibe-coding",
+      "title": "AI 데이터센터 전력 소모량을 본 앨런 튜링의 반응",
+      "caption": "요즘 AI가 전기 먹는 양을 알았더라면 무덤에서 뒤집어졌을 것(`Alan would be Turing in his grave`).",
+      "path": "images/06-ai-and-vibe-coding/alan-turing-power.png",
+      "width": 440,
+      "tags": ["앨런튜링", "AI전력", "데이터센터", "언어유희"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "xkcd-machine-learning",
+      "category": "06-ai-and-vibe-coding",
+      "title": "머신러닝의 본질: 선형대수 더미 삽으로 휘젓기",
+      "caption": "\"선형대수 더미에 데이터를 부어서 답을 뽑아.\" → \"답이 틀리면?\" → \"맞아 보일 때까지 삽으로 휘저어.\"",
+      "path": "images/06-ai-and-vibe-coding/xkcd-machine-learning.png",
+      "width": 420,
+      "tags": ["머신러닝", "선형대수", "하이퍼파라미터", "xkcd"],
+      "source": "xkcd #1838 (CC BY-NC 2.5)"
+    },
+    {
+      "id": "xkcd-tasks-bird",
+      "category": "06-ai-and-vibe-coding",
+      "title": "컴퓨터 과학에서 '쉬운 일'과 '불가능해 보이는 일'의 차이",
+      "caption": "\"국립공원인지 확인해 줘\" → \"몇 시간이면 돼요\" / \"새 사진인지 확인해 줘\" → \"연구팀이랑 5년 주세요\" (이제는 AI로 1초 컷!).",
+      "path": "images/06-ai-and-vibe-coding/xkcd-tasks-bird.png",
+      "width": 340,
+      "tags": ["컴퓨터비전", "AI발전", "기획자", "xkcd"],
+      "source": "xkcd #1425 (CC BY-NC 2.5)"
+    },
+    {
+      "id": "xkcd-neural-net",
+      "category": "06-ai-and-vibe-coding",
+      "title": "수작업으로 정리해 놓고 \"신경망(내 뇌) 학습시켜서 분류했다\"고 하기",
+      "caption": "공학 팁: 사람이 직접 손으로 분류했어도 기술적으로는 생물학적 신경망(뇌)을 훈련시켜 처리했다고 주장할 수 있다.",
+      "path": "images/06-ai-and-vibe-coding/xkcd-neural-net.png",
+      "width": 360,
+      "tags": ["신경망", "수작업", "AI사기", "xkcd"],
+      "source": "xkcd #2173 (CC BY-NC 2.5)"
+    },
+    {
+      "id": "xkcd-ml-captcha",
+      "category": "06-ai-and-vibe-coding",
+      "title": "로봇 반란에 대비해 인간에게 학습 데이터 뽑아내는 CAPTCHA",
+      "caption": "\"인간임을 증명하려면 로봇 반란이 일어났을 때 피난할 장소를 모두 클릭하세요.\"",
+      "path": "images/06-ai-and-vibe-coding/xkcd-ml-captcha.png",
+      "width": 320,
+      "tags": ["CAPTCHA", "학습데이터", "로봇반란", "xkcd"],
+      "source": "xkcd #2228 (CC BY-NC 2.5)"
+    },
+    {
+      "id": "xkcd-ai-hiring",
+      "category": "06-ai-and-vibe-coding",
+      "title": "AI 채용 알고리즘의 내부 가중치를 까봤더니...",
+      "caption": "학력 `0.0096` / 경력 `0.0520` / \"이 AI 채용 알고리즘을 적극 지지하고 확장하려는 열정\" `783.5629`.",
+      "path": "images/06-ai-and-vibe-coding/xkcd-ai-hiring.png",
+      "width": 520,
+      "tags": ["AI채용", "알고리즘편향", "가중치", "xkcd"],
+      "source": "xkcd #2237 (CC BY-NC 2.5)"
+    },
+    {
+      "id": "xkcd-ai-reassuring",
+      "category": "06-ai-and-vibe-coding",
+      "title": "\"그래도 인간을 위로하는 글은 인간이 더 잘 쓰지\" → \"파이썬 짰어\"",
+      "caption": "AI가 바둑까지 이긴다니... 그래도 인간을 안심시키는 우화는 인간이 잘 쓰겠지? → \"초당 수천 개 찍어내는 스크립트 방금 짰어.\"",
+      "path": "images/06-ai-and-vibe-coding/xkcd-ai-reassuring.png",
+      "width": 580,
+      "tags": ["생성형AI", "인간고유영역", "알파고", "xkcd"],
+      "source": "xkcd #1263 (CC BY-NC 2.5)"
     }
   ]
 }

@@ -17,6 +17,7 @@ body:
       label: 카테고리
       options:
         - 🚀 기획 · 개발 · 마감의 현실 (01-dev-lifecycle)
+        - 🤖 AI · ChatGPT · 바이브 코딩 (06-ai-and-vibe-coding)
         - 🐛 코딩 · 디버깅 · 리팩토링 (02-coding-debugging)
         - 🎨 프론트엔드 · 백엔드 · UX 대참사 (03-frontend-ux)
         - 🔥 배포 · Git · 인프라 · 보안 (04-deploy-git-infra)
