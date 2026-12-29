@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#1a1d21"/>
+  <!-- Clock Big -->
+  <rect x="52" y="36" width="236" height="104" rx="16" fill="#09090b" stroke="#22c55e" stroke-width="2.5"/>
+  <text x="170" y="70" text-anchor="middle" fill="#4ade80" font-family="'JetBrains Mono',monospace" font-size="14" font-weight="700">퇴근까지 1분 전 🎒</text>
+  <text x="170" y="118" text-anchor="middle" fill="#ffffff" font-family="'JetBrains Mono',monospace" font-size="48" font-weight="900">17:59</text>
+
+  <!-- Heartbeat Monitor -->
+  <rect x="312" y="36" width="436" height="104" rx="16" fill="#09090b" stroke="#ef4444" stroke-width="2.5"/>
+  <text x="336" y="64" fill="#f87171" font-family="'JetBrains Mono',monospace" font-size="14" font-weight="700">❤️ 심박수: 68 bpm → 184 bpm (알림 직후)</text>
+  <polyline points="336,106 390,106 408,92 422,118 438,106 488,106 500,66 514,128 528,62 544,128 558,64 574,126 590,66 606,126 622,68 638,124 654,68 670,124 686,70 704,120 726,106" fill="none" stroke="#ef4444" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Slack Notification Card -->
+  <rect x="52" y="168" width="696" height="218" rx="16" fill="#222529" stroke="#e01e5a" stroke-width="3"/>
+  <!-- Slack Accent Bar -->
+  <rect x="52" y="168" width="12" height="218" rx="4" fill="#e01e5a"/>
+  <circle cx="110" cy="224" r="24" fill="#e01e5a"/>
+  <text x="110" y="232" text-anchor="middle" fill="#fff" font-family="'JetBrains Mono',monospace" font-size="22" font-weight="900">!</text>
+  <text x="152" y="216" fill="#f8fafc" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="19" font-weight="800">팀장님</text>
+  <rect x="220" y="198" width="68" height="24" rx="5" fill="#e01e5a" fill-opacity="0.25"/>
+  <text x="254" y="215" text-anchor="middle" fill="#fb7185" font-family="'JetBrains Mono',monospace" font-size="12" font-weight="700">17:59 PM</text>
+
+  <text x="152" y="266" fill="#ffffff" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="27" font-weight="900">
+    <tspan fill="#fbbf24">@channel</tspan> 혹시 지금 잠시 허들 가능하신 분? 🙏
+  </text>
+  <text x="152" y="306" fill="#cbd5e1" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="20">"진짜 5분이면 끝나요! (실제 소요 시간: 1시간 40분)"</text>
+
+  <!-- Reactions -->
+  <g transform="translate(152, 330)">
+    <rect width="84" height="32" rx="16" fill="#2c2d30" stroke="#4a4b4f"/>
+    <text x="42" y="22" text-anchor="middle" fill="#e2e8f0" font-family="'Pretendard',sans-serif" font-size="15">👀 14</text>
+    <rect x="94" width="110" height="32" rx="16" fill="#2c2d30" stroke="#4a4b4f"/>
+    <text x="149" y="22" text-anchor="middle" fill="#e2e8f0" font-family="'Pretendard',sans-serif" font-size="15">🏃 이미퇴근 0</text>
+    <rect x="214" width="108" height="32" rx="16" fill="#2c2d30" stroke="#4a4b4f"/>
+    <text x="268" y="22" text-anchor="middle" fill="#e2e8f0" font-family="'Pretendard',sans-serif" font-size="15">😭 눈물 29</text>
+  </g>
+
+  <text x="400" y="446" text-anchor="middle" fill="#fca5a5" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="22" font-weight="800">🔊 "띠링—" (한국 개발자 공포 사운드 1위)</text>
+</svg>

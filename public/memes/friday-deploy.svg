@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="fireBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b0f12"/>
+      <stop offset="55%" stop-color="#5c1710"/>
+      <stop offset="100%" stop-color="#9e2a12"/>
+    </linearGradient>
+    <linearGradient id="flame1" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ff3b00"/>
+      <stop offset="60%" stop-color="#ff9900"/>
+      <stop offset="100%" stop-color="#ffee58"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#fireBg)"/>
+
+  <!-- Background Flames -->
+  <path d="M0 500 L0 300 Q55 190 95 290 Q150 130 210 280 Q275 160 330 295 Q410 120 475 275 Q540 160 610 290 Q680 140 740 280 Q775 210 800 270 L800 500 Z" fill="url(#flame1)" fill-opacity="0.32"/>
+
+  <!-- Server Racks on Fire -->
+  <g transform="translate(54, 108)">
+    <rect width="165" height="270" rx="8" fill="#18181b" stroke="#52525b" stroke-width="2"/>
+    <rect x="16" y="22" width="133" height="28" rx="4" fill="#27272a"/>
+    <circle cx="34" cy="36" r="5" fill="#ef4444"/><circle cx="52" cy="36" r="5" fill="#ef4444"/><circle cx="70" cy="36" r="5" fill="#f59e0b"/>
+    <rect x="16" y="64" width="133" height="28" rx="4" fill="#27272a"/>
+    <circle cx="34" cy="78" r="5" fill="#ef4444"/><circle cx="52" cy="78" r="5" fill="#ef4444"/>
+    <rect x="16" y="106" width="133" height="28" rx="4" fill="#27272a"/>
+    <text x="82" y="125" text-anchor="middle" fill="#ef4444" font-family="'JetBrains Mono',monospace" font-size="13" font-weight="700">CPU 999%</text>
+    <rect x="16" y="148" width="133" height="28" rx="4" fill="#27272a"/>
+    <text x="82" y="167" text-anchor="middle" fill="#f97316" font-family="'JetBrains Mono',monospace" font-size="13" font-weight="700">502 BAD GW</text>
+    <rect x="16" y="190" width="133" height="58" rx="4" fill="#09090b"/>
+    <text x="26" y="214" fill="#ef4444" font-family="'JetBrains Mono',monospace" font-size="12">FATAL: OOMKilled</text>
+    <text x="26" y="234" fill="#f59e0b" font-family="'JetBrains Mono',monospace" font-size="12">DB Conn: 0/100</text>
+  </g>
+
+  <!-- Alert Popups -->
+  <g transform="translate(530, 88)">
+    <rect width="224" height="54" rx="8" fill="#450a0a" stroke="#ef4444" stroke-width="2"/>
+    <text x="16" y="25" fill="#fca5a5" font-family="'JetBrains Mono',monospace" font-size="13" font-weight="700">🚨 PagerDuty (99+)</text>
+    <text x="16" y="44" fill="#ffffff" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="14">결제 API 응답 없음!</text>
+  </g>
+  <g transform="translate(550, 156)">
+    <rect width="204" height="54" rx="8" fill="#431407" stroke="#f97316" stroke-width="2"/>
+    <text x="16" y="25" fill="#fdba74" font-family="'JetBrains Mono',monospace" font-size="13" font-weight="700">💬 #장애대응-채널</text>
+    <text x="16" y="44" fill="#ffffff" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="14">방금 배포하신 분 누구죠?</text>
+  </g>
+
+  <!-- Center Character sitting with coffee -->
+  <g transform="translate(275, 162)">
+    <!-- Table -->
+    <rect x="12" y="176" width="220" height="18" rx="6" fill="#78350f"/>
+    <rect x="34" y="194" width="16" height="65" fill="#451a03"/>
+    <rect x="194" y="194" width="16" height="65" fill="#451a03"/>
+    <!-- Dev body -->
+    <rect x="64" y="114" width="84" height="68" rx="18" fill="#1e293b"/>
+    <circle cx="106" cy="76" r="40" fill="#fde68a"/>
+    <!-- Hat / hair -->
+    <path d="M66 66 Q106 24 146 66 Z" fill="#1e293b"/>
+    <!-- Calm eyes -->
+    <circle cx="92" cy="76" r="5" fill="#0f172a"/>
+    <circle cx="120" cy="76" r="5" fill="#0f172a"/>
+    <!-- Forced smile -->
+    <path d="M92 94 Q106 105 120 94" fill="none" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Sweat drop -->
+    <path d="M136 62 Q144 74 136 80 Q128 74 136 62 Z" fill="#38bdf8"/>
+    <!-- Coffee Cup -->
+    <rect x="158" y="142" width="32" height="34" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+    <path d="M190 150 Q204 150 204 160 Q204 170 190 170" fill="none" stroke="#f8fafc" stroke-width="4"/>
+    <text x="174" y="164" text-anchor="middle" fill="#1e293b" font-family="'JetBrains Mono',monospace" font-size="10" font-weight="800">아아</text>
+  </g>
+
+  <!-- Speech Bubble -->
+  <g transform="translate(245, 70)">
+    <rect width="270" height="72" rx="14" fill="#ffffff"/>
+    <polygon points="120,72 140,72 130,90" fill="#ffffff"/>
+    <text x="135" y="34" text-anchor="middle" fill="#0f172a" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="21" font-weight="900">"괜찮아요, 금방 복구돼요"</text>
+    <text x="135" y="58" text-anchor="middle" fill="#64748b" font-family="'JetBrains Mono',monospace" font-size="14" font-weight="700">(This is fine. ☕)</text>
+  </g>
+
+  <!-- Bottom Caption Bar -->
+  <rect x="0" y="424" width="800" height="76" fill="#09090b" fill-opacity="0.88"/>
+  <text x="400" y="458" text-anchor="middle" fill="#fef08a" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="25" font-weight="900">금요일 17:55 — "작은 CSS 한 줄만 고치고 배포했어요"</text>
+  <text x="400" y="484" text-anchor="middle" fill="#fca5a5" font-family="'JetBrains Mono',monospace" font-size="14">FRIDAY_DEPLOY_INCIDENT.log · 주말 반납 확정</text>
+</svg>

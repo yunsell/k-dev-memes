@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#0f0c29"/>
+  <!-- Left: 5 seconds prompt -->
+  <rect x="36" y="44" width="350" height="330" rx="14" fill="#1e1b4b" stroke="#818cf8" stroke-width="2.5"/>
+  <text x="211" y="84" text-anchor="middle" fill="#a5b4fc" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="22" font-weight="900">✨ AI로 5초 만에 구현</text>
+  <rect x="58" y="106" width="306" height="84" rx="10" fill="#09090b" stroke="#4f46e5"/>
+  <text x="74" y="136" fill="#818cf8" font-family="'JetBrains Mono',monospace" font-size="13">Prompt:</text>
+  <text x="74" y="166" fill="#ffffff" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="18" font-weight="700">"OAuth 로그인 완벽하게 짜줘"</text>
+  <rect x="58" y="206" width="306" height="92" rx="10" fill="#064e3b" fill-opacity="0.45" stroke="#10b981"/>
+  <text x="74" y="236" fill="#34d399" font-family="'JetBrains Mono',monospace" font-size="14" font-weight="700">AI: 네! 420줄 생성 완료! 🚀</text>
+  <text x="74" y="264" fill="#a7f3d0" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="15">"와 나 천재인가? 바이브 코딩 최고!"</text>
+  <text x="74" y="286" fill="#6ee7b7" font-family="'JetBrains Mono',monospace" font-size="13">소요 시간: 00:00:05</text>
+  <text x="211" y="346" text-anchor="middle" fill="#e0e7ff" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="20" font-weight="800">"오늘 칼퇴 각이다 😎"</text>
+
+  <!-- Right: 5 hours debugging -->
+  <rect x="414" y="44" width="350" height="330" rx="14" fill="#2e1065" stroke="#f43f5e" stroke-width="2.5"/>
+  <text x="589" y="84" text-anchor="middle" fill="#fda4af" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="22" font-weight="900">💀 내가 5시간째 디버깅</text>
+  <rect x="436" y="106" width="306" height="192" rx="10" fill="#09090b" stroke="#be123c"/>
+  <text x="452" y="136" fill="#fb7185" font-family="'JetBrains Mono',monospace" font-size="14" font-weight="700">오전 03:17 — 48번째 프롬프트:</text>
+  <text x="452" y="168" fill="#ffffff" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="16">"아까 고쳐달란 거 또 깨졌잖아;;"</text>
+  <text x="452" y="204" fill="#38bdf8" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="16">AI: "죄송합니다! 제가 실수했네요.</text>
+  <text x="452" y="228" fill="#38bdf8" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="16">완벽하게 수정했습니다!" (안 됨)</text>
+  <text x="452" y="264" fill="#fde047" font-family="'JetBrains Mono',monospace" font-size="13">Error: 존재하지 않는 라이브러리 import</text>
+  <text x="452" y="286" fill="#f87171" font-family="'JetBrains Mono',monospace" font-size="13">소요 시간: 05:12:44</text>
+  <text x="589" y="346" text-anchor="middle" fill="#ffe4e6" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="19" font-weight="800">"내가 직접 짰으면 30분이었다..."</text>
+
+  <!-- Bottom -->
+  <rect x="36" y="398" width="728" height="66" rx="12" fill="#18181b" stroke="#6366f1" stroke-width="2"/>
+  <text x="400" y="439" text-anchor="middle" fill="#f8fafc" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="22" font-weight="900">🤖 바이브 코딩의 법칙: 90%까지 5분, 나머지 10%에 5시간</text>
+</svg>

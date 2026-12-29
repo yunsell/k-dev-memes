@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#18181b"/>
+  <!-- Top: Anger -->
+  <rect x="44" y="36" width="712" height="176" rx="14" fill="#27272a" stroke="#ef4444" stroke-width="2"/>
+  <text x="72" y="76" fill="#f87171" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="22" font-weight="900">1. 레거시 코드를 발견한 나 🤬</text>
+  <rect x="72" y="94" width="656" height="96" rx="8" fill="#09090b"/>
+  <text x="92" y="126" fill="#a1a1aa" font-family="'JetBrains Mono',monospace" font-size="16">if (user != null &amp;&amp; user != undefined &amp;&amp; !!user == true) {</text>
+  <text x="92" y="152" fill="#fde047" font-family="'JetBrains Mono',monospace" font-size="16">  // TODO: 급해서 대충 짬. 나중에 꼭 고칠 것</text>
+  <text x="92" y="176" fill="#f87171" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="17" font-weight="700">"진짜 어떤 미친 놈이 코드를 이 따위로 짰어?! git blame 돌려!!"</text>
+
+  <!-- Arrow Down -->
+  <text x="400" y="247" text-anchor="middle" fill="#fbbf24" font-family="'JetBrains Mono',monospace" font-size="19" font-weight="800">▼ $ git blame src/legacy/auth.ts -L 42,45 ▼</text>
+
+  <!-- Bottom: Realization -->
+  <rect x="44" y="268" width="712" height="196" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="72" y="308" fill="#38bdf8" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="22" font-weight="900">2. git blame 결과 확인 직후 🤡</text>
+  <rect x="72" y="326" width="656" height="72" rx="8" fill="#09090b" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="92" y="356" fill="#64748b" font-family="'JetBrains Mono',monospace" font-size="15">a7f3c91 (</text>
+  <text x="176" y="356" fill="#facc15" font-family="'JetBrains Mono',monospace" font-size="17" font-weight="900">나 자신 (You)</text>
+  <text x="310" y="356" fill="#94a3b8" font-family="'JetBrains Mono',monospace" font-size="15"> 2025-06-14 02:41:19 +0900)  42)</text>
+  <text x="92" y="384" fill="#38bdf8" font-family="'JetBrains Mono',monospace" font-size="15">commit msg: "fix: 일단 돌아감 건들지 마셈"</text>
+  <text x="72" y="438" fill="#f8fafc" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="21" font-weight="800">"...아, 그땐 다 그럴 만한 사정이 있었겠지. (조용히 창을 닫는다)"</text>
+</svg>

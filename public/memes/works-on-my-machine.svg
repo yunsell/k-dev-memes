@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#111827"/>
+  <!-- Left Panel: Local -->
+  <rect x="34" y="40" width="352" height="330" rx="14" fill="#064e3b" fill-opacity="0.35" stroke="#10b981" stroke-width="2.5"/>
+  <text x="210" y="82" text-anchor="middle" fill="#34d399" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="24" font-weight="900">💻 내 맥북 (localhost)</text>
+  <rect x="58" y="106" width="304" height="176" rx="10" fill="#09090b" stroke="#065f46"/>
+  <text x="76" y="138" fill="#34d399" font-family="'JetBrains Mono',monospace" font-size="15">$ npm run start</text>
+  <text x="76" y="170" fill="#a7f3d0" font-family="'JetBrains Mono',monospace" font-size="16" font-weight="700">✓ Server ready (12ms)</text>
+  <text x="76" y="200" fill="#a7f3d0" font-family="'JetBrains Mono',monospace" font-size="16" font-weight="700">✓ HTTP 200 OK ✨</text>
+  <text x="76" y="230" fill="#a7f3d0" font-family="'JetBrains Mono',monospace" font-size="16" font-weight="700">✓ 0 errors, 0 warnings</text>
+  <text x="76" y="262" fill="#6ee7b7" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="15">"완벽한데? 퇴근하자!"</text>
+  <text x="210" y="330" text-anchor="middle" fill="#ecfdf5" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="22" font-weight="800">"어? 제 컴퓨터에선 되는데요?"</text>
+
+  <!-- Right Panel: Production -->
+  <rect x="414" y="40" width="352" height="330" rx="14" fill="#7f1d1d" fill-opacity="0.35" stroke="#ef4444" stroke-width="2.5"/>
+  <text x="590" y="82" text-anchor="middle" fill="#f87171" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="24" font-weight="900">🔥 프로덕션 서버</text>
+  <rect x="438" y="106" width="304" height="176" rx="10" fill="#09090b" stroke="#991b1b"/>
+  <text x="456" y="138" fill="#f87171" font-family="'JetBrains Mono',monospace" font-size="15">HTTP 500 Internal Error</text>
+  <text x="456" y="168" fill="#fca5a5" font-family="'JetBrains Mono',monospace" font-size="13">TypeError: Cannot read</text>
+  <text x="456" y="188" fill="#fca5a5" font-family="'JetBrains Mono',monospace" font-size="13">properties of undefined</text>
+  <text x="456" y="216" fill="#fbbf24" font-family="'JetBrains Mono',monospace" font-size="13">at main.js:1:948271</text>
+  <text x="456" y="246" fill="#ef4444" font-family="'JetBrains Mono',monospace" font-size="14" font-weight="700">ENV_KEY is missing 💥</text>
+  <text x="590" y="330" text-anchor="middle" fill="#fef2f2" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="21" font-weight="800">"그럼 네 맥북을 서버실에 꽂자"</text>
+
+  <!-- VS Badge -->
+  <circle cx="400" cy="205" r="28" fill="#1e293b" stroke="#f59e0b" stroke-width="3"/>
+  <text x="400" y="213" text-anchor="middle" fill="#fbbf24" font-family="'JetBrains Mono',monospace" font-size="20" font-weight="900">VS</text>
+
+  <!-- Bottom Docker Joke -->
+  <rect x="34" y="394" width="732" height="72" rx="12" fill="#1e3a8a" fill-opacity="0.55" stroke="#3b82f6" stroke-width="2"/>
+  <text x="400" y="427" text-anchor="middle" fill="#93c5fd" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="20" font-weight="800">🐳 그렇게 Docker가 탄생했습니다.</text>
+  <text x="400" y="452" text-anchor="middle" fill="#dbeafe" font-family="'JetBrains Mono',monospace" font-size="14">"Certified: Works On My Machine™" — .env 파일 안 올린 건 비밀</text>
+</svg>
