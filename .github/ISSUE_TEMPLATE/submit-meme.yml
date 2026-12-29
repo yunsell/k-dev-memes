@@ -20,6 +20,7 @@ body:
         - 🐛 코딩 · 디버깅 · 리팩토링 (02-coding-debugging)
         - 🎨 프론트엔드 · 백엔드 · UX 대참사 (03-frontend-ux)
         - 🔥 배포 · Git · 인프라 · 보안 (04-deploy-git-infra)
+        - 🖥️ 다크모드 · IDE · 언어별 밈 (05-ide-and-tools)
         - ☕ 개발자 일상 · 복붙 · 커리어 (05-dev-life)
     validations:
       required: true

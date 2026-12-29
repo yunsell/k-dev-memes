@@ -4,7 +4,7 @@
 
 **PR 리뷰, 슬랙, 발표 자료, 야근 중 현타 올 때 바로 꺼내 쓰는 개발자 밈 모음집**
 
-![Total Memes](https://img.shields.io/badge/총_짤방-36개-007acc?style=for-the-badge) ![Static](https://img.shields.io/badge/만화·이미지-28개-10b981?style=for-the-badge) ![GIF](https://img.shields.io/badge/상황별_움짤-8개-f59e0b?style=for-the-badge) ![PRs Welcome](https://img.shields.io/badge/PR_제보-환영-2ea44f?style=for-the-badge)
+![Total Memes](https://img.shields.io/badge/총_짤방-80개-007acc?style=for-the-badge) ![Static](https://img.shields.io/badge/만화·이미지-64개-10b981?style=for-the-badge) ![GIF](https://img.shields.io/badge/상황별_움짤-16개-f59e0b?style=for-the-badge) ![PRs Welcome](https://img.shields.io/badge/PR_제보-환영-2ea44f?style=for-the-badge)
 
 > ⭐ 마음에 드는 짤을 발견하셨다면 우측 상단 **Star**를 눌러 즐겨찾기해 두세요!
 >
@@ -19,11 +19,109 @@
 
 | 카테고리 | 설명 | 짤방 수 |
 | :--- | :--- | :---: |
-| [🚀 기획 · 개발 · 마감의 현실](#01-dev-lifecycle) | 원래 계획한 디자인부터 베타 테스트, 마감 직전 사양 변경까지 | **4개** |
-| [🐛 코딩 · 디버깅 · 리팩토링](#02-coding-debugging) | 건드리면 망하는 코드, 추리 게임 디버깅, 새벽 3시 세미콜론 | **8개** |
-| [🎨 프론트엔드 · 백엔드 · UX 대참사](#03-frontend-ux) | 개발자의 '직관적인 UI' vs 유저의 상상을 초월하는 사용법 | **5개** |
-| [🔥 배포 · Git · 인프라 · 보안](#04-deploy-git-infra) | 오픈소스 젠가, 프로덕션 배포 기도, SQL 인젝션, 월요일 먹통 | **7개** |
-| [☕ 개발자 일상 · 복붙 · 커리어](#05-dev-life) | 스택오버플로우, 컴파일 농땡이, 0부터 세기, 회의·발표 생존기 | **12개** |
+| [🚀 기획 · 개발 · 마감의 현실](#01-dev-lifecycle) | 원래 계획한 디자인부터 스파게티 요구사항, 마감 직전 사양 변경까지 | **9개** |
+| [🐛 코딩 · 디버깅 · 리팩토링](#02-coding-debugging) | console.log 국룰, 건드리면 파업하는 코드, 고양이 디버깅, 새벽 3시 세미콜론 | **18개** |
+| [🎨 프론트엔드 · JS · CSS · UX](#03-frontend-ux) | CSS 에어컨, JavaScript의 신비, 개발자의 '직관적 UI' vs 실제 유저 | **10개** |
+| [🔥 배포 · Git · 인프라 · 보안](#04-deploy-git-infra) | 서버실 성수 뿌리기, 오픈소스 젠가, Git의 진실, SQL 인젝션, 크롬 RAM | **13개** |
+| [🖥️ 다크모드 · IDE · 언어별 밈](#05-ide-and-tools) | 라이트모드 눈뽕, Visual Studio 대왕 숟가락, Java vs JS, 이진법 10개 | **10개** |
+| [☕ 개발자 일상 · 복붙 · 커리어](#05-dev-life) | 구글링 원숭이, 스택오버플로우, 커피→코드 변환, 컴파일 농땡이, 회의 생존기 | **20개** |
+
+<details>
+<summary>🔎 전체 80개 짤방 제목 한눈에 보기 (빠른 점프)</summary>
+
+**🚀 기획 · 개발 · 마감의 현실**
+- [프로그램의 완성 과정 (고양이 8컷)](#meme-program-lifecycle-cat)
+- [고객 요구사항 vs 모든 예외 처리 후 코드베이스](#meme-spaghetti-requirements)
+- [팀장님: "내일까지 그 기능 끝내주세요"](#meme-finish-by-tomorrow)
+- [리사 심슨의 일침: "마감일 잡는다고 빨리 끝나지 않습니다"](#meme-deadline-lisa)
+- [좋은 코드를 짜는 법 (순서도)](#meme-xkcd-good-code)
+- [자동화의 이론과 현실](#meme-automation-reality)
+- [자동화 가성비 공식 표 (5년 기준 본전 계산기)](#meme-xkcd-worth-the-time)
+- [배포 이틀 전에 고객이 사양을 변경하자고 할 때 (GIF)](#meme-client-spec-change)
+- [클라이언트가 프로토타입 목업 이미지를 클릭하려고 할 때 (GIF)](#meme-mockup-click)
+
+**🐛 코딩 · 디버깅 · 리팩토링**
+- [디버거 쓰기 vs console.log("aaaaaa")](#meme-drake-console-log)
+- [버그가 너무 안 풀려서 결국 고양이가 직접 참전함](#meme-cat-debugging)
+- [코드 깔끔하게 정리했더니 파업하는 프로그램](#meme-refactor-pingu)
+- [공식 문서 안 읽고 짰는데 어쨌든 돌아갈 때](#meme-scissors-lock-works)
+- [내 코드 일부가 안 돌아가서 인터넷 코드로 대충 대체했을 때](#meme-chandelier-copy-paste)
+- [컴파일 에러 잡았더니 뒤에 기다리고 있는 최종 보스들](#meme-compiler-linker-runtime)
+- [디버깅: 탐정·피해자·범인이 모두 나인 추리 게임](#meme-debugging-mystery)
+- [과거의 내가 미래의 나에게 남긴 소름 돋는 주석](#meme-xkcd-future-self)
+- [코드 리뷰 극딜: "불타는 버스도 일단은 굴러가거든"](#meme-xkcd-code-quality)
+- [while 문과 do...while 문의 완벽한 차이](#meme-while-vs-dowhile)
+- [인간이 가장 강력한 전능감을 느끼는 순간](#meme-fix-others-bug)
+- [잠들기 직전 찾아오는 클립보드 공포](#meme-clipboard-horror)
+- [내가 500줄 짜서 만든 것 vs 유튜버가 50줄로 만든 것](#meme-code-500-vs-50)
+- [세미콜론 하나 때문에 2시간 헤맨 걸 깨달았을 때 (GIF)](#meme-semicolon-2hours)
+- [새벽 3시에 디버깅을 시도하는 모습 (GIF)](#meme-debug-3am)
+- [몇 시간 코딩 후 내 스크립트를 처음 실행해 봤을 때 (GIF)](#meme-first-run)
+- [고생하던 내 스크립트가 드디어 작동되는 순간 (GIF)](#meme-script-works)
+- [정규표현식을 써서 한 방에 원하는 결과를 뽑아냈을 때 (GIF)](#meme-regex-oneshot)
+
+**🎨 프론트엔드 · JS · CSS · UX**
+- [프론트엔드 vs 백엔드 현실 고증](#meme-frontend-vs-backend)
+- [.air-conditioner { margin-left: -25px; }](#meme-css-air-conditioner)
+- ["JavaScript가 제일 좋아!" → 취한 JS: "11" + 1 = "111", "11" - 1 = 10](#meme-js-11-plus-minus)
+- ["보지 마 리키! JS 프레임워크 병에 물든다!"](#meme-js-framework-ricky)
+- ["UI 완전 직관적이라 유저들이 좋아할 거야!" (톨게이트 편)](#meme-ui-simple-tollgate)
+- ["Hold your finger"를 문자 그대로 이해한 유저](#meme-ui-hold-your-finger)
+- [DON'T PULL / PUSH ONLY — 레이아웃 UX 대참사](#meme-dont-pull-push-only)
+- [영국 개발자가 CSS에서 color 칠 때마다 느끼는 불편함](#meme-british-css-color)
+- [HTML · JavaScript · CSS 한 방에 이해하기](#meme-html-js-css-body)
+- [새로운 CSS를 처음으로 적용해 봤을 때 (GIF)](#meme-new-css-applied)
+
+**🔥 배포 · Git · 인프라 · 보안**
+- [서버실에 성수 뿌리기: # /etc/init.d/daemon stop](#meme-daemon-stop-priest)
+- [현대 디지털 인프라를 떠받치는 오픈소스 젠가](#meme-xkcd-dependency)
+- [Git의 원리와 실제 사용법](#meme-xkcd-git)
+- [SQL 인젝션의 전설: Little Bobby Tables](#meme-xkcd-sql-injection)
+- [새로운 표준(프레임워크)이 탄생하는 과정](#meme-xkcd-standards)
+- [VPN의 작동 원리 (초간단 시각화)](#meme-how-vpn-works)
+- [RAM 2GB 컴퓨터에 크롬 띄우기](#meme-chrome-2gb-ram)
+- [새 백신 프로그램을 설치했을 때 컴퓨터의 반응](#meme-antivirus-sus)
+- [실제 프로덕션 환경으로 deploy하는 순간 (GIF)](#meme-prod-deploy)
+- [내 코드가 프로덕션에서 박살 났다는 걸 선고받았을 때 (GIF)](#meme-prod-crashed)
+- [테스트를 거치지 않은 코드가 한 번에 완벽하게 작동할 때 (GIF)](#meme-no-test-works)
+- [금요일엔 완벽히 되던 코드가 월요일에 먹통일 때 (GIF)](#meme-friday-to-monday)
+- [시스템 관리자로부터 root 권한을 받았을 때 (GIF)](#meme-root-access)
+
+**🖥️ 다크모드 · IDE · 언어별 밈**
+- [새로운 IDE가 출시됐을 때 개발자의 첫 질문](#meme-batman-dark-mode)
+- [각 종족이 가장 두려워하는 것](#meme-vampire-light-ide)
+- [라이트 테마 vs 다크 테마 (드레이크)](#meme-drake-dark-theme)
+- [10줄짜리 XML 파일 더블클릭했는데 Visual Studio가 켜질 때](#meme-visual-studio-spoon)
+- [1997년에도 2020년에도 영원히 '30억 대의 기기에서 실행되는 Java'](#meme-java-3-billion)
+- ["넌 JavaScript 맡아!" / "저 Java 부트캠프 나왔는데요!"](#meme-java-bootcamp-js)
+- [음악 장르로 설명하는 프로그래밍 언어 8종](#meme-programming-music)
+- ["왜 반복문 변수명은 항상 i, j만 써?" → "그건 법이야!"](#meme-loop-ij-law)
+- [NewVar vs newVar (카멜케이스의 품격)](#meme-camelcase-pooh)
+- ["진법 10개 대봐" → "십진법, 이진법" (이진수 개그)](#meme-b99-10-number-systems)
+
+**☕ 개발자 일상 · 복붙 · 커리어**
+- [의사: "구글링한다고 의사가 되진 않아요" / 개발자: (눈치)](#meme-google-monkey)
+- ["개발자시죠? 스택오버플로우 복붙하는 거 맞죠?"](#meme-stackoverflow-yes)
+- [공식 문서 읽어 → 스택오버플로우 답변 복붙](#meme-read-the-docs-joey)
+- [내 코드 고칠 때 vs 내 인생 문제 고칠 때 (뚱이)](#meme-patrick-code-vs-life)
+- [개발자의 생물학적 구조: 커피 → 마법 → 코드](#meme-how-coffee-works)
+- [개발밈 구경할 때 vs 실제 코딩할 때](#meme-office-memes-vs-coding)
+- [개발밈을 보고 있는 개발자의 속마음](#meme-friends-pain-humor)
+- [비개발자 친구한테 개발밈 보냈는데 안 웃길 때](#meme-pikachu-non-programmer)
+- [15일 무료 체험 → '카드 정보를 입력하세요'](#meme-squidward-free-trial)
+- [합법적으로 농땡이 피우는 1위 변명: "컴파일 중이에요!"](#meme-xkcd-compiling)
+- ["넌 내 인생의 1번이야" (속마음: 난 0부터 세지만...)](#meme-index-starts-at-0)
+- [프로그래머 3명이 술집에 들어가서 맥주 3잔을 시킬 때](#meme-three-beers-binary)
+- [Java 개발자에게 JavaScript 포지션 제안하는 리크루터](#meme-java-vs-javascript)
+- ["나 Java에서 C++ 써" (캡틴 아메리카 엘리베이터)](#meme-cpp-in-java)
+- [예의 바른 개발자의 리눅스 꿀팁: alias please="sudo"](#meme-alias-please-sudo)
+- ["코딩 어쩜 그렇게 잘해? 타고난 재능인가 봐..."](#meme-coding-is-practice)
+- [최첨단 화상회의의 현실](#meme-vr-meeting-lag)
+- [PM이 갑자기 내 모니터를 쳐다볼 때 (GIF)](#meme-pm-watching-monitor)
+- [발표 도중 아무도 버그를 눈치채지 못했을 때 (GIF)](#meme-demo-no-one-noticed)
+- [다들 버그 고치고 있는데 내 일 끝나서 주말에 놀러 갈 때 (GIF)](#meme-weekend-escape)
+
+</details>
 
 - 👉 [🤝 새로운 개발밈 제보 / PR 기여 방법](#-새로운-개발밈-제보--기여-방법)
 - 👉 [⚖️ 출처 및 삭제 요청 안내](#️-출처-및-삭제-요청-안내)
@@ -31,10 +129,11 @@
 ---
 
 <a id="01-dev-lifecycle"></a>
-## 🚀 기획 · 개발 · 마감의 현실 (4)
+## 🚀 기획 · 개발 · 마감의 현실 (9)
 
-> 원래 계획한 디자인부터 베타 테스트, 마감 직전 사양 변경까지
+> 원래 계획한 디자인부터 스파게티 요구사항, 마감 직전 사양 변경까지
 
+<a id="meme-program-lifecycle-cat"></a>
 ### 프로그램의 완성 과정 (고양이 8컷)
 
 원래 계획 → 꼬리에 80% 시간 투입 → 베타 테스트 → 여러 번 업데이트 후 기괴해진 모습 → 그래도 내 새끼라 사랑하는 개발자.
@@ -56,6 +155,29 @@
 
 ---
 
+<a id="meme-spaghetti-requirements"></a>
+### 고객 요구사항 vs 모든 예외 처리 후 코드베이스
+
+기획서엔 일직선 고속도로였는데 엣지 케이스 다 막고 나니 지옥의 8중 스파게티 인터체인지가 되었다.
+
+<p align="center">
+  <img src="./images/01-dev-lifecycle/spaghetti-requirements.png" width="520" alt="고객 요구사항 vs 모든 예외 처리 후 코드베이스" />
+</p>
+
+<p align="center"><sub><code>#요구사항</code> <code>#스파게티코드</code> <code>#예외처리</code> <code>#아키텍처</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![고객 요구사항 vs 모든 예외 처리 후 코드베이스](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/01-dev-lifecycle/spaghetti-requirements.png)
+```
+
+</details>
+
+---
+
+<a id="meme-finish-by-tomorrow"></a>
 ### 팀장님: "내일까지 그 기능 끝내주세요"
 
 초반엔 완벽한 아키텍처로 시작했으나 마감 3시간 전에 영혼을 팔아 완성한 결과물.
@@ -77,6 +199,51 @@
 
 ---
 
+<a id="meme-deadline-lisa"></a>
+### 리사 심슨의 일침: "마감일 잡는다고 빨리 끝나지 않습니다"
+
+무작정 데드라인을 당긴다고 개발 속도가 빨라지진 않는다 (기술 부채만 3배로 늘 뿐).
+
+<p align="center">
+  <img src="./images/01-dev-lifecycle/deadline-lisa.png" width="460" alt="리사 심슨의 일침: &quot;마감일 잡는다고 빨리 끝나지 않습니다&quot;" />
+</p>
+
+<p align="center"><sub><code>#마감일</code> <code>#일정산정</code> <code>#PM</code> <code>#심슨</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![리사 심슨의 일침: "마감일 잡는다고 빨리 끝나지 않습니다"](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/01-dev-lifecycle/deadline-lisa.png)
+```
+
+</details>
+
+---
+
+<a id="meme-xkcd-good-code"></a>
+### 좋은 코드를 짜는 법 (순서도)
+
+빨리 짜면 스파게티가 되어 갈아엎고, 제대로 짜면 도중에 요구사항이 바뀌어 갈아엎는다. '좋은 코드'로 가는 길은 물음표뿐.
+
+<p align="center">
+  <img src="./images/01-dev-lifecycle/xkcd-good-code.png" width="400" alt="좋은 코드를 짜는 법 (순서도)" />
+</p>
+
+<p align="center"><sub><code>#클린코드</code> <code>#리팩토링</code> <code>#순서도</code> <code>#xkcd</code> · 출처: xkcd #844 (CC BY-NC 2.5)</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![좋은 코드를 짜는 법 (순서도)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/01-dev-lifecycle/xkcd-good-code.png)
+```
+
+</details>
+
+---
+
+<a id="meme-automation-reality"></a>
 ### 자동화의 이론과 현실
 
 "이 반복 작업, 자동화 스크립트 짜서 시간 아껴야지!" → 평생 자동화 스크립트만 디버깅하고 정작 원래 일은 못 함.
@@ -98,6 +265,29 @@
 
 ---
 
+<a id="meme-xkcd-worth-the-time"></a>
+### 자동화 가성비 공식 표 (5년 기준 본전 계산기)
+
+매일 1분 아끼는 작업을 자동화하는 데 하루 이상 쓰면 손해지만, 개발자는 이미 이틀째 스크립트를 짜고 있다.
+
+<p align="center">
+  <img src="./images/01-dev-lifecycle/xkcd-worth-the-time.png" width="540" alt="자동화 가성비 공식 표 (5년 기준 본전 계산기)" />
+</p>
+
+<p align="center"><sub><code>#자동화</code> <code>#생산성</code> <code>#표</code> <code>#xkcd</code> · 출처: xkcd #1205 (CC BY-NC 2.5)</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![자동화 가성비 공식 표 (5년 기준 본전 계산기)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/01-dev-lifecycle/xkcd-worth-the-time.png)
+```
+
+</details>
+
+---
+
+<a id="meme-client-spec-change"></a>
 ### 배포 이틀 전에 고객이 사양을 변경하자고 할 때 (GIF)
 
 지금까지 쌓아 올린 일정과 멘탈이 한순간에 무너지는 순간.
@@ -119,13 +309,80 @@
 
 ---
 
+<a id="meme-mockup-click"></a>
+### 클라이언트가 프로토타입 목업 이미지를 클릭하려고 할 때 (GIF)
+
+"어? 여기 버튼 눌러도 아무 일도 안 일어나는데요?" — "그건 그냥 PPT 캡처입니다..."
+
+<p align="center">
+  <img src="./images/01-dev-lifecycle/mockup-click.gif" width="440" alt="클라이언트가 프로토타입 목업 이미지를 클릭하려고 할 때 (GIF)" />
+</p>
+
+<p align="center"><sub><code>#프로토타입</code> <code>#목업</code> <code>#클라이언트</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![클라이언트가 프로토타입 목업 이미지를 클릭하려고 할 때 (GIF)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/01-dev-lifecycle/mockup-click.gif)
+```
+
+</details>
+
+---
+
 <p align="right"><a href="#toc">⬆️ 목차로 돌아가기</a></p>
 
 <a id="02-coding-debugging"></a>
-## 🐛 코딩 · 디버깅 · 리팩토링 (8)
+## 🐛 코딩 · 디버깅 · 리팩토링 (18)
 
-> 건드리면 망하는 코드, 추리 게임 디버깅, 새벽 3시 세미콜론
+> console.log 국룰, 건드리면 파업하는 코드, 고양이 디버깅, 새벽 3시 세미콜론
 
+<a id="meme-drake-console-log"></a>
+### 디버거 쓰기 vs console.log("aaaaaa")
+
+훌륭한 IDE 브레이크포인트 디버거를 놔두고 결국 `console.log("got here"); console.log("aaaaaa");`로 돌아온다.
+
+<p align="center">
+  <img src="./images/02-coding-debugging/drake-console-log.png" width="460" alt="디버거 쓰기 vs console.log(&quot;aaaaaa&quot;)" />
+</p>
+
+<p align="center"><sub><code>#console.log</code> <code>#디버깅</code> <code>#드레이크</code> <code>#국룰</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![디버거 쓰기 vs console.log("aaaaaa")](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/02-coding-debugging/drake-console-log.png)
+```
+
+</details>
+
+---
+
+<a id="meme-cat-debugging"></a>
+### 버그가 너무 안 풀려서 결국 고양이가 직접 참전함
+
+한숨 쉬며 화면만 노려보고 있었더니 집사 대신 팔 괴고 코드를 분석해 주는 시니어 냥이.
+
+<p align="center">
+  <img src="./images/02-coding-debugging/cat-debugging.png" width="480" alt="버그가 너무 안 풀려서 결국 고양이가 직접 참전함" />
+</p>
+
+<p align="center"><sub><code>#고양이</code> <code>#디버깅</code> <code>#페어프로그래밍</code> <code>#버그</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![버그가 너무 안 풀려서 결국 고양이가 직접 참전함](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/02-coding-debugging/cat-debugging.png)
+```
+
+</details>
+
+---
+
+<a id="meme-refactor-pingu"></a>
 ### 코드 깔끔하게 정리했더니 파업하는 프로그램
 
 내 프로그램: 완벽히 작동 중 → 나: 리팩토링 좀 해볼까? → 프로그램: "흥, 그럼 이제 안 할 건데."
@@ -147,6 +404,73 @@
 
 ---
 
+<a id="meme-scissors-lock-works"></a>
+### 공식 문서 안 읽고 짰는데 어쨌든 돌아갈 때
+
+가위 손잡이에 자물쇠를 걸어 잠근 캐비닛. 설계 의도는 전혀 아니지만 일단 문은 안 열린다.
+
+<p align="center">
+  <img src="./images/02-coding-debugging/scissors-lock-works.png" width="480" alt="공식 문서 안 읽고 짰는데 어쨌든 돌아갈 때" />
+</p>
+
+<p align="center"><sub><code>#일단돌아감</code> <code>#공식문서</code> <code>#임시처리</code> <code>#공감</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![공식 문서 안 읽고 짰는데 어쨌든 돌아갈 때](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/02-coding-debugging/scissors-lock-works.png)
+```
+
+</details>
+
+---
+
+<a id="meme-chandelier-copy-paste"></a>
+### 내 코드 일부가 안 돌아가서 인터넷 코드로 대충 대체했을 때
+
+헤드라이트가 고장 나서 황금 샹들리에를 달아놓은 자동차. 주변 코드랑 분위기는 안 맞지만 일단 환하다.
+
+<p align="center">
+  <img src="./images/02-coding-debugging/chandelier-copy-paste.png" width="480" alt="내 코드 일부가 안 돌아가서 인터넷 코드로 대충 대체했을 때" />
+</p>
+
+<p align="center"><sub><code>#복붙</code> <code>#스택오버플로우</code> <code>#누더기코드</code> <code>#해결</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![내 코드 일부가 안 돌아가서 인터넷 코드로 대충 대체했을 때](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/02-coding-debugging/chandelier-copy-paste.png)
+```
+
+</details>
+
+---
+
+<a id="meme-compiler-linker-runtime"></a>
+### 컴파일 에러 잡았더니 뒤에 기다리고 있는 최종 보스들
+
+"잘 가라 컴파일 에러! 이제 고생 끝!" → 몽둥이 든 링커 에러 → 초대형 괴물 런타임 에러.
+
+<p align="center">
+  <img src="./images/02-coding-debugging/compiler-linker-runtime.png" width="460" alt="컴파일 에러 잡았더니 뒤에 기다리고 있는 최종 보스들" />
+</p>
+
+<p align="center"><sub><code>#컴파일에러</code> <code>#런타임에러</code> <code>#디버깅</code> <code>#C++</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![컴파일 에러 잡았더니 뒤에 기다리고 있는 최종 보스들](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/02-coding-debugging/compiler-linker-runtime.png)
+```
+
+</details>
+
+---
+
+<a id="meme-debugging-mystery"></a>
 ### 디버깅: 탐정·피해자·범인이 모두 나인 추리 게임
 
 범인을 잡으려고 `git blame`을 돌렸더니 6개월 전의 내가 웃고 있다.
@@ -168,6 +492,51 @@
 
 ---
 
+<a id="meme-xkcd-future-self"></a>
+### 과거의 내가 미래의 나에게 남긴 소름 돋는 주석
+
+"미래의 나에게: 이 파일을 열었다면 파서 함수가 결국 터졌다는 뜻이겠지. 못 고치니까 새로 짜라. 추신: 아이슬란드 여행은 갔니?"
+
+<p align="center">
+  <img src="./images/02-coding-debugging/xkcd-future-self.png" width="360" alt="과거의 내가 미래의 나에게 남긴 소름 돋는 주석" />
+</p>
+
+<p align="center"><sub><code>#주석</code> <code>#과거의나</code> <code>#레거시</code> <code>#xkcd</code> · 출처: xkcd #1421 (CC BY-NC 2.5)</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![과거의 내가 미래의 나에게 남긴 소름 돋는 주석](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/02-coding-debugging/xkcd-future-self.png)
+```
+
+</details>
+
+---
+
+<a id="meme-xkcd-code-quality"></a>
+### 코드 리뷰 극딜: "불타는 버스도 일단은 굴러가거든"
+
+"아무튼 지금은 잘 돌아가잖아요!" — "불타고 있는 버스도 일단은 잘 굴러가지."
+
+<p align="center">
+  <img src="./images/02-coding-debugging/xkcd-code-quality.png" width="520" alt="코드 리뷰 극딜: &quot;불타는 버스도 일단은 굴러가거든&quot;" />
+</p>
+
+<p align="center"><sub><code>#코드리뷰</code> <code>#코드품질</code> <code>#스파게티</code> <code>#xkcd</code> · 출처: xkcd #1695 (CC BY-NC 2.5)</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![코드 리뷰 극딜: "불타는 버스도 일단은 굴러가거든"](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/02-coding-debugging/xkcd-code-quality.png)
+```
+
+</details>
+
+---
+
+<a id="meme-while-vs-dowhile"></a>
 ### while 문과 do...while 문의 완벽한 차이
 
 조건 먼저 확인하고 멈추는 로드러너(`while`) vs 일단 한 번 뛰고 나서 절벽인 걸 깨닫는 코요테(`do...while`).
@@ -189,6 +558,7 @@
 
 ---
 
+<a id="meme-fix-others-bug"></a>
 ### 인간이 가장 강력한 전능감을 느끼는 순간
 
 돈 < 권력 < 남이 짠 코드의 버그를 고쳐줬을 때.
@@ -210,6 +580,7 @@
 
 ---
 
+<a id="meme-clipboard-horror"></a>
 ### 잠들기 직전 찾아오는 클립보드 공포
 
 뇌: "방금 그 코드 Ctrl+C 했지? 혹시 클립보드에 중요한 거 복사해 뒀던 거 아니야?" (눈 번쩍)
@@ -231,6 +602,7 @@
 
 ---
 
+<a id="meme-code-500-vs-50"></a>
 ### 내가 500줄 짜서 만든 것 vs 유튜버가 50줄로 만든 것
 
 내 코드는 그림판 집인데 코딩 유튜버는 50줄 만에 초호화 모던 대저택을 뽑아낸다.
@@ -252,6 +624,7 @@
 
 ---
 
+<a id="meme-semicolon-2hours"></a>
 ### 세미콜론 하나 때문에 2시간 헤맨 걸 깨달았을 때 (GIF)
 
 분명 엄청난 아키텍처 문제인 줄 알았는데 오타 한 글자였다.
@@ -273,6 +646,7 @@
 
 ---
 
+<a id="meme-debug-3am"></a>
 ### 새벽 3시에 디버깅을 시도하는 모습 (GIF)
 
 뇌는 이미 로그아웃했는데 손가락만 로그를 찍고 있다.
@@ -294,13 +668,80 @@
 
 ---
 
+<a id="meme-first-run"></a>
+### 몇 시간 코딩 후 내 스크립트를 처음 실행해 봤을 때 (GIF)
+
+중간에 한 번도 안 돌려보고 300줄 짠 뒤 실행 버튼을 누른 최후.
+
+<p align="center">
+  <img src="./images/02-coding-debugging/first-run.gif" width="440" alt="몇 시간 코딩 후 내 스크립트를 처음 실행해 봤을 때 (GIF)" />
+</p>
+
+<p align="center"><sub><code>#첫실행</code> <code>#에러폭발</code> <code>#스크립트</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![몇 시간 코딩 후 내 스크립트를 처음 실행해 봤을 때 (GIF)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/02-coding-debugging/first-run.gif)
+```
+
+</details>
+
+---
+
+<a id="meme-script-works"></a>
+### 고생하던 내 스크립트가 드디어 작동되는 순간 (GIF)
+
+개발자 도파민이 최고조에 달하는 순간.
+
+<p align="center">
+  <img src="./images/02-coding-debugging/script-works.gif" width="440" alt="고생하던 내 스크립트가 드디어 작동되는 순간 (GIF)" />
+</p>
+
+<p align="center"><sub><code>#성공</code> <code>#도파민</code> <code>#쾌감</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![고생하던 내 스크립트가 드디어 작동되는 순간 (GIF)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/02-coding-debugging/script-works.gif)
+```
+
+</details>
+
+---
+
+<a id="meme-regex-oneshot"></a>
+### 정규표현식을 써서 한 방에 원하는 결과를 뽑아냈을 때 (GIF)
+
+나도 모르게 천재 해커가 된 것 같은 착각이 드는 마법.
+
+<p align="center">
+  <img src="./images/02-coding-debugging/regex-oneshot.gif" width="440" alt="정규표현식을 써서 한 방에 원하는 결과를 뽑아냈을 때 (GIF)" />
+</p>
+
+<p align="center"><sub><code>#정규표현식</code> <code>#Regex</code> <code>#원샷</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![정규표현식을 써서 한 방에 원하는 결과를 뽑아냈을 때 (GIF)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/02-coding-debugging/regex-oneshot.gif)
+```
+
+</details>
+
+---
+
 <p align="right"><a href="#toc">⬆️ 목차로 돌아가기</a></p>
 
 <a id="03-frontend-ux"></a>
-## 🎨 프론트엔드 · 백엔드 · UX 대참사 (5)
+## 🎨 프론트엔드 · JS · CSS · UX (10)
 
-> 개발자의 '직관적인 UI' vs 유저의 상상을 초월하는 사용법
+> CSS 에어컨, JavaScript의 신비, 개발자의 '직관적 UI' vs 실제 유저
 
+<a id="meme-frontend-vs-backend"></a>
 ### 프론트엔드 vs 백엔드 현실 고증
 
 사용자가 보는 우아한 화면(Frontend) vs 절벽 끝에서 온몸으로 서버를 붙잡고 버티는 현실(Backend).
@@ -322,6 +763,73 @@
 
 ---
 
+<a id="meme-css-air-conditioner"></a>
+### .air-conditioner { margin-left: -25px; }
+
+현실 세계에 CSS 음수 마진을 잘못 적용한 호텔 방 에어컨.
+
+<p align="center">
+  <img src="./images/03-frontend-ux/css-air-conditioner.png" width="460" alt=".air-conditioner { margin-left: -25px; }" />
+</p>
+
+<p align="center"><sub><code>#CSS</code> <code>#margin</code> <code>#레이아웃</code> <code>#프론트엔드</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![.air-conditioner { margin-left: -25px; }](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/03-frontend-ux/css-air-conditioner.png)
+```
+
+</details>
+
+---
+
+<a id="meme-js-11-plus-minus"></a>
+### "JavaScript가 제일 좋아!" → 취한 JS: "11" + 1 = "111", "11" - 1 = 10
+
+문자열에 1을 더하면 문자열이 되고, 1을 빼면 숫자가 되는 자바스크립트의 경이로운 타입 변환.
+
+<p align="center">
+  <img src="./images/03-frontend-ux/js-11-plus-minus.png" width="480" alt="&quot;JavaScript가 제일 좋아!&quot; → 취한 JS: &quot;11&quot; + 1 = &quot;111&quot;, &quot;11&quot; - 1 = 10" />
+</p>
+
+<p align="center"><sub><code>#JavaScript</code> <code>#타입변환</code> <code>#프론트엔드</code> <code>#SrGrafo</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+!["JavaScript가 제일 좋아!" → 취한 JS: "11" + 1 = "111", "11" - 1 = 10](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/03-frontend-ux/js-11-plus-minus.png)
+```
+
+</details>
+
+---
+
+<a id="meme-js-framework-ricky"></a>
+### "보지 마 리키! JS 프레임워크 병에 물든다!"
+
+"이미 늦었어요 엄마. 전 지금 차세대 초경량 TypeScript 기반 Node/Deno 호환 프레임워크를 만들고 있어요."
+
+<p align="center">
+  <img src="./images/03-frontend-ux/js-framework-ricky.png" width="440" alt="&quot;보지 마 리키! JS 프레임워크 병에 물든다!&quot;" />
+</p>
+
+<p align="center"><sub><code>#JavaScript</code> <code>#프레임워크</code> <code>#프론트엔드</code> <code>#만화</code> · 출처: Extra Fabulous Comics 패러디</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+!["보지 마 리키! JS 프레임워크 병에 물든다!"](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/03-frontend-ux/js-framework-ricky.png)
+```
+
+</details>
+
+---
+
+<a id="meme-ui-simple-tollgate"></a>
 ### "UI 완전 직관적이라 유저들이 좋아할 거야!" (톨게이트 편)
 
 개발자의 상식을 언제나 가볍게 뛰어넘는 실제 사용자의 창의력.
@@ -343,6 +851,7 @@
 
 ---
 
+<a id="meme-ui-hold-your-finger"></a>
 ### "Hold your finger"를 문자 그대로 이해한 유저
 
 화면에 지문을 대라는 뜻이었지만 유저는 자기 손가락을 소중히 감싸 쥐었다.
@@ -364,6 +873,7 @@
 
 ---
 
+<a id="meme-dont-pull-push-only"></a>
 ### DON'T PULL / PUSH ONLY — 레이아웃 UX 대참사
 
 가로로 읽으면 '당기지 마시오, 밀기만 하시오', 세로로 읽으면 '밀지 마시오, 당기기만 하시오'.
@@ -385,6 +895,29 @@
 
 ---
 
+<a id="meme-british-css-color"></a>
+### 영국 개발자가 CSS에서 color 칠 때마다 느끼는 불편함
+
+`colour`가 아니라 미국식 `color`로 써야만 먹히는 CSS에 대한 사소한 고찰.
+
+<p align="center">
+  <img src="./images/03-frontend-ux/british-css-color.png" width="460" alt="영국 개발자가 CSS에서 color 칠 때마다 느끼는 불편함" />
+</p>
+
+<p align="center"><sub><code>#CSS</code> <code>#영어</code> <code>#프론트엔드</code> <code>#소소한고통</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![영국 개발자가 CSS에서 color 칠 때마다 느끼는 불편함](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/03-frontend-ux/british-css-color.png)
+```
+
+</details>
+
+---
+
+<a id="meme-html-js-css-body"></a>
 ### HTML · JavaScript · CSS 한 방에 이해하기
 
 뼈대(HTML) + 움직이는 근육(JavaScript) + 예쁘게 꾸미는 겉모습(CSS).
@@ -406,13 +939,58 @@
 
 ---
 
+<a id="meme-new-css-applied"></a>
+### 새로운 CSS를 처음으로 적용해 봤을 때 (GIF)
+
+분명 버튼 색깔 하나 바꿨는데 화면 전체 레이아웃이 우주로 날아가 버림.
+
+<p align="center">
+  <img src="./images/03-frontend-ux/new-css-applied.gif" width="440" alt="새로운 CSS를 처음으로 적용해 봤을 때 (GIF)" />
+</p>
+
+<p align="center"><sub><code>#CSS</code> <code>#레이아웃붕괴</code> <code>#프론트엔드</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![새로운 CSS를 처음으로 적용해 봤을 때 (GIF)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/03-frontend-ux/new-css-applied.gif)
+```
+
+</details>
+
+---
+
 <p align="right"><a href="#toc">⬆️ 목차로 돌아가기</a></p>
 
 <a id="04-deploy-git-infra"></a>
-## 🔥 배포 · Git · 인프라 · 보안 (7)
+## 🔥 배포 · Git · 인프라 · 보안 (13)
 
-> 오픈소스 젠가, 프로덕션 배포 기도, SQL 인젝션, 월요일 먹통
+> 서버실 성수 뿌리기, 오픈소스 젠가, Git의 진실, SQL 인젝션, 크롬 RAM
 
+<a id="meme-daemon-stop-priest"></a>
+### 서버실에 성수 뿌리기: # /etc/init.d/daemon stop
+
+배포 전 경건한 기도 메타의 끝판왕 — 데몬(악마)을 물리적으로 퇴치하는 인프라 운영.
+
+<p align="center">
+  <img src="./images/04-deploy-git-infra/daemon-stop-priest.png" width="520" alt="서버실에 성수 뿌리기: # /etc/init.d/daemon stop" />
+</p>
+
+<p align="center"><sub><code>#서버실</code> <code>#기도메타</code> <code>#Linux</code> <code>#daemon</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![서버실에 성수 뿌리기: # /etc/init.d/daemon stop](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/04-deploy-git-infra/daemon-stop-priest.png)
+```
+
+</details>
+
+---
+
+<a id="meme-xkcd-dependency"></a>
 ### 현대 디지털 인프라를 떠받치는 오픈소스 젠가
 
 전 세계 거대 IT 인프라의 바닥을 네브래스카의 한 개발자가 2003년부터 무보수로 유지보수하는 작은 프로젝트 하나가 지탱하고 있다.
@@ -434,6 +1012,7 @@
 
 ---
 
+<a id="meme-xkcd-git"></a>
 ### Git의 원리와 실제 사용법
 
 "그래프 이론 기반 분산 트리 모델이야!" → "어떻게 써?" → "몰라, 명령어 몇 개 외워 치다가 꼬이면 폴더 지우고 다시 clone해."
@@ -455,6 +1034,7 @@
 
 ---
 
+<a id="meme-xkcd-sql-injection"></a>
 ### SQL 인젝션의 전설: Little Bobby Tables
 
 아들 이름을 `Robert'); DROP TABLE Students;--`로 지었더니 학교 전산실 학생 테이블이 날아갔다.
@@ -476,6 +1056,7 @@
 
 ---
 
+<a id="meme-xkcd-standards"></a>
 ### 새로운 표준(프레임워크)이 탄생하는 과정
 
 표준이 14개나 있네? 다 통합하는 완벽한 표준을 만들자! → 결과: 표준이 15개가 되었다.
@@ -497,6 +1078,73 @@
 
 ---
 
+<a id="meme-how-vpn-works"></a>
+### VPN의 작동 원리 (초간단 시각화)
+
+중간 경유지(터널링)를 한 번 거쳐서 트래픽을 받아 마시는 완벽한 비유.
+
+<p align="center">
+  <img src="./images/04-deploy-git-infra/how-vpn-works.png" width="460" alt="VPN의 작동 원리 (초간단 시각화)" />
+</p>
+
+<p align="center"><sub><code>#VPN</code> <code>#네트워크</code> <code>#프록시</code> <code>#보안</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![VPN의 작동 원리 (초간단 시각화)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/04-deploy-git-infra/how-vpn-works.png)
+```
+
+</details>
+
+---
+
+<a id="meme-chrome-2gb-ram"></a>
+### RAM 2GB 컴퓨터에 크롬 띄우기
+
+경차 트렁크에 3인용 거대 소파(Chrome)를 쑤셔 넣는 눈물겨운 메모리 사투.
+
+<p align="center">
+  <img src="./images/04-deploy-git-infra/chrome-2gb-ram.png" width="520" alt="RAM 2GB 컴퓨터에 크롬 띄우기" />
+</p>
+
+<p align="center"><sub><code>#Chrome</code> <code>#RAM</code> <code>#메모리부족</code> <code>#인프라</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![RAM 2GB 컴퓨터에 크롬 띄우기](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/04-deploy-git-infra/chrome-2gb-ram.png)
+```
+
+</details>
+
+---
+
+<a id="meme-antivirus-sus"></a>
+### 새 백신 프로그램을 설치했을 때 컴퓨터의 반응
+
+"컴퓨터야, 새 백신이야 인사해!" → "안녕!" → 컴퓨터: "너 바이러스처럼 들리는데?"
+
+<p align="center">
+  <img src="./images/04-deploy-git-infra/antivirus-sus.png" width="460" alt="새 백신 프로그램을 설치했을 때 컴퓨터의 반응" />
+</p>
+
+<p align="center"><sub><code>#백신</code> <code>#보안</code> <code>#오탐</code> <code>#System32Comics</code> · 출처: System32Comics</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![새 백신 프로그램을 설치했을 때 컴퓨터의 반응](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/04-deploy-git-infra/antivirus-sus.png)
+```
+
+</details>
+
+---
+
+<a id="meme-prod-deploy"></a>
 ### 실제 프로덕션 환경으로 deploy하는 순간 (GIF)
 
 배포 버튼 누르고 모니터링 대시보드를 지켜보는 심정.
@@ -518,6 +1166,29 @@
 
 ---
 
+<a id="meme-prod-crashed"></a>
+### 내 코드가 프로덕션에서 박살 났다는 걸 선고받았을 때 (GIF)
+
+방금 배포 끝내고 커피 한 모금 마시려던 찰나 슬랙 알람이 폭주하기 시작했다.
+
+<p align="center">
+  <img src="./images/04-deploy-git-infra/prod-crashed.gif" width="440" alt="내 코드가 프로덕션에서 박살 났다는 걸 선고받았을 때 (GIF)" />
+</p>
+
+<p align="center"><sub><code>#장애</code> <code>#프로덕션</code> <code>#롤백</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![내 코드가 프로덕션에서 박살 났다는 걸 선고받았을 때 (GIF)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/04-deploy-git-infra/prod-crashed.gif)
+```
+
+</details>
+
+---
+
+<a id="meme-no-test-works"></a>
 ### 테스트를 거치지 않은 코드가 한 번에 완벽하게 작동할 때 (GIF)
 
 기쁘기보다 오히려 소름이 돋는 순간 ('이게 왜 되지...?').
@@ -539,6 +1210,7 @@
 
 ---
 
+<a id="meme-friday-to-monday"></a>
 ### 금요일엔 완벽히 되던 코드가 월요일에 먹통일 때 (GIF)
 
 주말 동안 아무도 코드를 안 건드렸는데 왜 안 되는 걸까.
@@ -560,13 +1232,285 @@
 
 ---
 
+<a id="meme-root-access"></a>
+### 시스템 관리자로부터 root 권한을 받았을 때 (GIF)
+
+큰 힘에는 큰 책임(`rm -rf` 주의)이 따릅니다.
+
+<p align="center">
+  <img src="./images/04-deploy-git-infra/root-access.gif" width="440" alt="시스템 관리자로부터 root 권한을 받았을 때 (GIF)" />
+</p>
+
+<p align="center"><sub><code>#root권한</code> <code>#sudo</code> <code>#인프라</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![시스템 관리자로부터 root 권한을 받았을 때 (GIF)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/04-deploy-git-infra/root-access.gif)
+```
+
+</details>
+
+---
+
+<p align="right"><a href="#toc">⬆️ 목차로 돌아가기</a></p>
+
+<a id="05-ide-and-tools"></a>
+## 🖥️ 다크모드 · IDE · 언어별 밈 (10)
+
+> 라이트모드 눈뽕, Visual Studio 대왕 숟가락, Java vs JS, 이진법 10개
+
+<a id="meme-batman-dark-mode"></a>
+### 새로운 IDE가 출시됐을 때 개발자의 첫 질문
+
+기능보다 먼저 묻는 말: "검은색(다크 모드)도 나오나요?"
+
+<p align="center">
+  <img src="./images/05-ide-and-tools/batman-dark-mode.png" width="480" alt="새로운 IDE가 출시됐을 때 개발자의 첫 질문" />
+</p>
+
+<p align="center"><sub><code>#다크모드</code> <code>#IDE</code> <code>#배트맨</code> <code>#취향</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![새로운 IDE가 출시됐을 때 개발자의 첫 질문](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-ide-and-tools/batman-dark-mode.png)
+```
+
+</details>
+
+---
+
+<a id="meme-vampire-light-ide"></a>
+### 각 종족이 가장 두려워하는 것
+
+뱀파이어 → 햇빛, 슈퍼맨 → 크립토나이트, 프로그래머 → 라이트 모드 IDE.
+
+<p align="center">
+  <img src="./images/05-ide-and-tools/vampire-light-ide.jpg" width="440" alt="각 종족이 가장 두려워하는 것" />
+</p>
+
+<p align="center"><sub><code>#라이트모드</code> <code>#눈뽕</code> <code>#IDE</code> <code>#다크모드</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![각 종족이 가장 두려워하는 것](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-ide-and-tools/vampire-light-ide.jpg)
+```
+
+</details>
+
+---
+
+<a id="meme-drake-dark-theme"></a>
+### 라이트 테마 vs 다크 테마 (드레이크)
+
+코드는 역시 새까만 화면에 형광빛 신택스 하이라이팅이 국룰.
+
+<p align="center">
+  <img src="./images/05-ide-and-tools/drake-dark-theme.png" width="460" alt="라이트 테마 vs 다크 테마 (드레이크)" />
+</p>
+
+<p align="center"><sub><code>#다크모드</code> <code>#VSCode</code> <code>#드레이크</code> <code>#테마</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![라이트 테마 vs 다크 테마 (드레이크)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-ide-and-tools/drake-dark-theme.png)
+```
+
+</details>
+
+---
+
+<a id="meme-visual-studio-spoon"></a>
+### 10줄짜리 XML 파일 더블클릭했는데 Visual Studio가 켜질 때
+
+시리얼 한 그릇 먹으려고 2미터짜리 대왕 숟가락을 꺼내 드는 기분.
+
+<p align="center">
+  <img src="./images/05-ide-and-tools/visual-studio-spoon.png" width="440" alt="10줄짜리 XML 파일 더블클릭했는데 Visual Studio가 켜질 때" />
+</p>
+
+<p align="center"><sub><code>#VisualStudio</code> <code>#IDE</code> <code>#XML</code> <code>#과잉스펙</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![10줄짜리 XML 파일 더블클릭했는데 Visual Studio가 켜질 때](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-ide-and-tools/visual-studio-spoon.png)
+```
+
+</details>
+
+---
+
+<a id="meme-java-3-billion"></a>
+### 1997년에도 2020년에도 영원히 '30억 대의 기기에서 실행되는 Java'
+
+스마트폰이 수십억 대 늘어나도 오라클 인스톨러의 숫자는 늘 30억 대에 머물러 있다.
+
+<p align="center">
+  <img src="./images/05-ide-and-tools/java-3-billion.png" width="440" alt="1997년에도 2020년에도 영원히 '30억 대의 기기에서 실행되는 Java'" />
+</p>
+
+<p align="center"><sub><code>#Java</code> <code>#Oracle</code> <code>#인스톨러</code> <code>#고전밈</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![1997년에도 2020년에도 영원히 '30억 대의 기기에서 실행되는 Java'](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-ide-and-tools/java-3-billion.png)
+```
+
+</details>
+
+---
+
+<a id="meme-java-bootcamp-js"></a>
+### "넌 JavaScript 맡아!" / "저 Java 부트캠프 나왔는데요!"
+
+입사 첫날 내가 배운 언어와 실무 배정 스택이 전혀 다를 때의 절규.
+
+<p align="center">
+  <img src="./images/05-ide-and-tools/java-bootcamp-js.png" width="360" alt="&quot;넌 JavaScript 맡아!&quot; / &quot;저 Java 부트캠프 나왔는데요!&quot;" />
+</p>
+
+<p align="center"><sub><code>#Java</code> <code>#JavaScript</code> <code>#부트캠프</code> <code>#실무</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+!["넌 JavaScript 맡아!" / "저 Java 부트캠프 나왔는데요!"](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-ide-and-tools/java-bootcamp-js.png)
+```
+
+</details>
+
+---
+
+<a id="meme-programming-music"></a>
+### 음악 장르로 설명하는 프로그래밍 언어 8종
+
+JS는 뭐든 다 하는 원맨밴드, Java는 수업을 들어야 이해되는 17세기 교향곡, Lisp은 팬들이 무서운 블랙메탈.
+
+<p align="center">
+  <img src="./images/05-ide-and-tools/programming-music.png" width="440" alt="음악 장르로 설명하는 프로그래밍 언어 8종" />
+</p>
+
+<p align="center"><sub><code>#프로그래밍언어</code> <code>#PHP</code> <code>#JavaScript</code> <code>#Haskell</code> <code>#Toggl</code> · 출처: Toggl / Mart Virkus</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![음악 장르로 설명하는 프로그래밍 언어 8종](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-ide-and-tools/programming-music.png)
+```
+
+</details>
+
+---
+
+<a id="meme-loop-ij-law"></a>
+### "왜 반복문 변수명은 항상 i, j만 써?" → "그건 법이야!"
+
+포르트란 시절부터 내려온 인류 개발자 불문율 (`for (let i = 0; ...)`).
+
+<p align="center">
+  <img src="./images/05-ide-and-tools/loop-ij-law.png" width="460" alt="&quot;왜 반복문 변수명은 항상 i, j만 써?&quot; → &quot;그건 법이야!&quot;" />
+</p>
+
+<p align="center"><sub><code>#반복문</code> <code>#변수명</code> <code>#네이밍</code> <code>#불문율</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+!["왜 반복문 변수명은 항상 i, j만 써?" → "그건 법이야!"](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-ide-and-tools/loop-ij-law.png)
+```
+
+</details>
+
+---
+
+<a id="meme-camelcase-pooh"></a>
+### NewVar vs newVar (카멜케이스의 품격)
+
+첫 글자만 소문자로 바꿨을 뿐인데 갑자기 턱시도 입은 클린 코드 느낌이 난다.
+
+<p align="center">
+  <img src="./images/05-ide-and-tools/camelcase-pooh.png" width="460" alt="NewVar vs newVar (카멜케이스의 품격)" />
+</p>
+
+<p align="center"><sub><code>#카멜케이스</code> <code>#네이밍</code> <code>#컨벤션</code> <code>#푸우</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![NewVar vs newVar (카멜케이스의 품격)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-ide-and-tools/camelcase-pooh.png)
+```
+
+</details>
+
+---
+
+<a id="meme-b99-10-number-systems"></a>
+### "진법 10개 대봐" → "십진법, 이진법" (이진수 개그)
+
+세상에는 10종류의 사람이 있다. 이진법을 아는 사람과 모르는 사람.
+
+<p align="center">
+  <img src="./images/05-ide-and-tools/b99-10-number-systems.png" width="480" alt="&quot;진법 10개 대봐&quot; → &quot;십진법, 이진법&quot; (이진수 개그)" />
+</p>
+
+<p align="center"><sub><code>#이진법</code> <code>#브루클린99</code> <code>#컴공개그</code> <code>#진법</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+!["진법 10개 대봐" → "십진법, 이진법" (이진수 개그)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-ide-and-tools/b99-10-number-systems.png)
+```
+
+</details>
+
+---
+
 <p align="right"><a href="#toc">⬆️ 목차로 돌아가기</a></p>
 
 <a id="05-dev-life"></a>
-## ☕ 개발자 일상 · 복붙 · 커리어 (12)
+## ☕ 개발자 일상 · 복붙 · 커리어 (20)
 
-> 스택오버플로우, 컴파일 농땡이, 0부터 세기, 회의·발표 생존기
+> 구글링 원숭이, 스택오버플로우, 커피→코드 변환, 컴파일 농땡이, 회의 생존기
 
+<a id="meme-google-monkey"></a>
+### 의사: "구글링한다고 의사가 되진 않아요" / 개발자: (눈치)
+
+검색 실력이 곧 연차인 개발자 업계에서는 뜨끔해서 눈을 피할 수밖에 없는 말.
+
+<p align="center">
+  <img src="./images/05-dev-life/google-monkey.png" width="460" alt="의사: &quot;구글링한다고 의사가 되진 않아요&quot; / 개발자: (눈치)" />
+</p>
+
+<p align="center"><sub><code>#구글링</code> <code>#검색실력</code> <code>#눈치</code> <code>#국룰</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![의사: "구글링한다고 의사가 되진 않아요" / 개발자: (눈치)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-dev-life/google-monkey.png)
+```
+
+</details>
+
+---
+
+<a id="meme-stackoverflow-yes"></a>
 ### "개발자시죠? 스택오버플로우 복붙하는 거 맞죠?"
 
 "지금 우리 업계 전체를 모욕하신 거 아시죠? ...근데 맞아요."
@@ -588,6 +1532,7 @@
 
 ---
 
+<a id="meme-read-the-docs-joey"></a>
 ### 공식 문서 읽어 → 스택오버플로우 답변 복붙
 
 시니어: "공식 / 문서를 / 읽으세요." → 주니어: "스택오버플로우 답변 복붙!"
@@ -609,6 +1554,139 @@
 
 ---
 
+<a id="meme-patrick-code-vs-life"></a>
+### 내 코드 고칠 때 vs 내 인생 문제 고칠 때 (뚱이)
+
+코드 버그는 현미경 들고 분석하면서 정작 내 생활 패턴과 인생 버그는 못 고침.
+
+<p align="center">
+  <img src="./images/05-dev-life/patrick-code-vs-life.png" width="480" alt="내 코드 고칠 때 vs 내 인생 문제 고칠 때 (뚱이)" />
+</p>
+
+<p align="center"><sub><code>#뚱이</code> <code>#현실</code> <code>#개발자일상</code> <code>#스폰지밥</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![내 코드 고칠 때 vs 내 인생 문제 고칠 때 (뚱이)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-dev-life/patrick-code-vs-life.png)
+```
+
+</details>
+
+---
+
+<a id="meme-how-coffee-works"></a>
+### 개발자의 생물학적 구조: 커피 → 마법 → 코드
+
+오전 아이스 아메리카노가 공급되지 않으면 컴파일 자체가 중단되는 인체 메커니즘.
+
+<p align="center">
+  <img src="./images/05-dev-life/how-coffee-works.png" width="420" alt="개발자의 생물학적 구조: 커피 → 마법 → 코드" />
+</p>
+
+<p align="center"><sub><code>#커피</code> <code>#아아</code> <code>#카페인</code> <code>#개발자</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![개발자의 생물학적 구조: 커피 → 마법 → 코드](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-dev-life/how-coffee-works.png)
+```
+
+</details>
+
+---
+
+<a id="meme-office-memes-vs-coding"></a>
+### 개발밈 구경할 때 vs 실제 코딩할 때
+
+지금 이 README 보면서 웃고 있지만 5분 뒤에 에러 로그 보면 다시 울어야 함.
+
+<p align="center">
+  <img src="./images/05-dev-life/office-memes-vs-coding.png" width="460" alt="개발밈 구경할 때 vs 실제 코딩할 때" />
+</p>
+
+<p align="center"><sub><code>#개발밈</code> <code>#더오피스</code> <code>#현타</code> <code>#공감</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![개발밈 구경할 때 vs 실제 코딩할 때](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-dev-life/office-memes-vs-coding.png)
+```
+
+</details>
+
+---
+
+<a id="meme-friends-pain-humor"></a>
+### 개발밈을 보고 있는 개발자의 속마음
+
+"아, 내 고통을 기반으로 한 유머군. 하하하..." (웃고 있지만 눈물이 난다).
+
+<p align="center">
+  <img src="./images/05-dev-life/friends-pain-humor.png" width="460" alt="개발밈을 보고 있는 개발자의 속마음" />
+</p>
+
+<p align="center"><sub><code>#개발밈</code> <code>#프렌즈</code> <code>#고통</code> <code>#공감</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![개발밈을 보고 있는 개발자의 속마음](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-dev-life/friends-pain-humor.png)
+```
+
+</details>
+
+---
+
+<a id="meme-pikachu-non-programmer"></a>
+### 비개발자 친구한테 개발밈 보냈는데 안 웃길 때
+
+나 혼자 5분간 웃다가 보냈는데 "...이게 왜 웃겨?"라는 답장이 왔을 때의 충격.
+
+<p align="center">
+  <img src="./images/05-dev-life/pikachu-non-programmer.png" width="440" alt="비개발자 친구한테 개발밈 보냈는데 안 웃길 때" />
+</p>
+
+<p align="center"><sub><code>#피카츄</code> <code>#비개발자</code> <code>#개발밈</code> <code>#공감</code> · 출처: codewithpom/dev-meme</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![비개발자 친구한테 개발밈 보냈는데 안 웃길 때](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-dev-life/pikachu-non-programmer.png)
+```
+
+</details>
+
+---
+
+<a id="meme-squidward-free-trial"></a>
+### 15일 무료 체험 → '카드 정보를 입력하세요'
+
+신나서 가입하려다가 결제 카드 입력창 보자마자 빛의 속도로 탭 닫기.
+
+<p align="center">
+  <img src="./images/05-dev-life/squidward-free-trial.png" width="460" alt="15일 무료 체험 → '카드 정보를 입력하세요'" />
+</p>
+
+<p align="center"><sub><code>#무료체험</code> <code>#구독</code> <code>#징징이</code> <code>#SaaS</code> · 출처: r/ProgrammerHumor</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![15일 무료 체험 → '카드 정보를 입력하세요'](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-dev-life/squidward-free-trial.png)
+```
+
+</details>
+
+---
+
+<a id="meme-xkcd-compiling"></a>
 ### 합법적으로 농땡이 피우는 1위 변명: "컴파일 중이에요!"
 
 팀장님: "야 일 안 해?!" → 개발자: "컴파일 중이에요!" → 팀장님: "아, 계속 하세요."
@@ -630,6 +1708,7 @@
 
 ---
 
+<a id="meme-index-starts-at-0"></a>
 ### "넌 내 인생의 1번이야" (속마음: 난 0부터 세지만...)
 
 배열 인덱스가 0부터 시작하는 프로그래머의 은밀한 고백.
@@ -651,6 +1730,7 @@
 
 ---
 
+<a id="meme-three-beers-binary"></a>
 ### 프로그래머 3명이 술집에 들어가서 맥주 3잔을 시킬 때
 
 손가락 두 개를 펼치며 "맥주 3잔 주세요" (0, 1, 2니까 맞음).
@@ -672,6 +1752,7 @@
 
 ---
 
+<a id="meme-java-vs-javascript"></a>
 ### Java 개발자에게 JavaScript 포지션 제안하는 리크루터
 
 Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같다.
@@ -693,6 +1774,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
 
 ---
 
+<a id="meme-cpp-in-java"></a>
 ### "나 Java에서 C++ 써" (캡틴 아메리카 엘리베이터)
 
 `System.out.println(c++);` — 개발자 아재 개그 최강자.
@@ -714,6 +1796,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
 
 ---
 
+<a id="meme-alias-please-sudo"></a>
 ### 예의 바른 개발자의 리눅스 꿀팁: alias please="sudo"
 
 `$ please shutdown` — 터미널과 다정하게 대화하는 법.
@@ -735,6 +1818,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
 
 ---
 
+<a id="meme-coding-is-practice"></a>
 ### "코딩 어쩜 그렇게 잘해? 타고난 재능인가 봐..."
 
 "연습이야." → "신비롭네, 타고난 천재..." → "연습이라고."
@@ -756,6 +1840,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
 
 ---
 
+<a id="meme-vr-meeting-lag"></a>
 ### 최첨단 화상회의의 현실
 
 "제 목소리 들리시나요? 마이크 바꿔보실래요? 지금 말하고 계신가요?"
@@ -777,6 +1862,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
 
 ---
 
+<a id="meme-pm-watching-monitor"></a>
 ### PM이 갑자기 내 모니터를 쳐다볼 때 (GIF)
 
 0.1초 만에 Alt+Tab으로 코드 창 띄우는 개발자 반사신경.
@@ -798,6 +1884,7 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
 
 ---
 
+<a id="meme-demo-no-one-noticed"></a>
 ### 발표 도중 아무도 버그를 눈치채지 못했을 때 (GIF)
 
 시연 중 에러가 났지만 자연스럽게 다음 슬라이드로 넘어갔을 때의 안도감.
@@ -813,6 +1900,28 @@ Java와 JavaScript의 관계는 햄(Ham)과 햄스터(Hamster)의 관계와 같�
 
 ```markdown
 ![발표 도중 아무도 버그를 눈치채지 못했을 때 (GIF)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-dev-life/demo-no-one-noticed.gif)
+```
+
+</details>
+
+---
+
+<a id="meme-weekend-escape"></a>
+### 다들 버그 고치고 있는데 내 일 끝나서 주말에 놀러 갈 때 (GIF)
+
+슬랙 알림 끄고 유유히 퇴근하는 승리자의 발걸음.
+
+<p align="center">
+  <img src="./images/05-dev-life/weekend-escape.gif" width="440" alt="다들 버그 고치고 있는데 내 일 끝나서 주말에 놀러 갈 때 (GIF)" />
+</p>
+
+<p align="center"><sub><code>#칼퇴</code> <code>#주말</code> <code>#퇴근</code> <code>#움짤</code> · 출처: Luavis/life-of-programmer</sub></p>
+
+<details>
+<summary>📋 PR 코멘트 / 블로그용 Markdown 복사</summary>
+
+```markdown
+![다들 버그 고치고 있는데 내 일 끝나서 주말에 놀러 갈 때 (GIF)](https://raw.githubusercontent.com/yunsell/k-dev-memes/main/images/05-dev-life/weekend-escape.gif)
 ```
 
 </details>

@@ -6,31 +6,37 @@
       "id": "01-dev-lifecycle",
       "emoji": "🚀",
       "title": "기획 · 개발 · 마감의 현실",
-      "description": "원래 계획한 디자인부터 베타 테스트, 마감 직전 사양 변경까지"
+      "description": "원래 계획한 디자인부터 스파게티 요구사항, 마감 직전 사양 변경까지"
     },
     {
       "id": "02-coding-debugging",
       "emoji": "🐛",
       "title": "코딩 · 디버깅 · 리팩토링",
-      "description": "건드리면 망하는 코드, 추리 게임 디버깅, 새벽 3시 세미콜론"
+      "description": "console.log 국룰, 건드리면 파업하는 코드, 고양이 디버깅, 새벽 3시 세미콜론"
     },
     {
       "id": "03-frontend-ux",
       "emoji": "🎨",
-      "title": "프론트엔드 · 백엔드 · UX 대참사",
-      "description": "개발자의 '직관적인 UI' vs 유저의 상상을 초월하는 사용법"
+      "title": "프론트엔드 · JS · CSS · UX",
+      "description": "CSS 에어컨, JavaScript의 신비, 개발자의 '직관적 UI' vs 실제 유저"
     },
     {
       "id": "04-deploy-git-infra",
       "emoji": "🔥",
       "title": "배포 · Git · 인프라 · 보안",
-      "description": "오픈소스 젠가, 프로덕션 배포 기도, SQL 인젝션, 월요일 먹통"
+      "description": "서버실 성수 뿌리기, 오픈소스 젠가, Git의 진실, SQL 인젝션, 크롬 RAM"
+    },
+    {
+      "id": "05-ide-and-tools",
+      "emoji": "🖥️",
+      "title": "다크모드 · IDE · 언어별 밈",
+      "description": "라이트모드 눈뽕, Visual Studio 대왕 숟가락, Java vs JS, 이진법 10개"
     },
     {
       "id": "05-dev-life",
       "emoji": "☕",
       "title": "개발자 일상 · 복붙 · 커리어",
-      "description": "스택오버플로우, 컴파일 농땡이, 0부터 세기, 회의·발표 생존기"
+      "description": "구글링 원숭이, 스택오버플로우, 커피→코드 변환, 컴파일 농땡이, 회의 생존기"
     }
   ],
   "memes": [
@@ -45,6 +51,16 @@
       "source": "인터넷 고전 개발밈"
     },
     {
+      "id": "spaghetti-requirements",
+      "category": "01-dev-lifecycle",
+      "title": "고객 요구사항 vs 모든 예외 처리 후 코드베이스",
+      "caption": "기획서엔 일직선 고속도로였는데 엣지 케이스 다 막고 나니 지옥의 8중 스파게티 인터체인지가 되었다.",
+      "path": "images/01-dev-lifecycle/spaghetti-requirements.png",
+      "width": 520,
+      "tags": ["요구사항", "스파게티코드", "예외처리", "아키텍처"],
+      "source": "codewithpom/dev-meme"
+    },
+    {
       "id": "finish-by-tomorrow",
       "category": "01-dev-lifecycle",
       "title": "팀장님: \"내일까지 그 기능 끝내주세요\"",
@@ -53,6 +69,26 @@
       "width": 520,
       "tags": ["마감", "일정", "야근", "치타짤"],
       "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "deadline-lisa",
+      "category": "01-dev-lifecycle",
+      "title": "리사 심슨의 일침: \"마감일 잡는다고 빨리 끝나지 않습니다\"",
+      "caption": "무작정 데드라인을 당긴다고 개발 속도가 빨라지진 않는다 (기술 부채만 3배로 늘 뿐).",
+      "path": "images/01-dev-lifecycle/deadline-lisa.png",
+      "width": 460,
+      "tags": ["마감일", "일정산정", "PM", "심슨"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "xkcd-good-code",
+      "category": "01-dev-lifecycle",
+      "title": "좋은 코드를 짜는 법 (순서도)",
+      "caption": "빨리 짜면 스파게티가 되어 갈아엎고, 제대로 짜면 도중에 요구사항이 바뀌어 갈아엎는다. '좋은 코드'로 가는 길은 물음표뿐.",
+      "path": "images/01-dev-lifecycle/xkcd-good-code.png",
+      "width": 400,
+      "tags": ["클린코드", "리팩토링", "순서도", "xkcd"],
+      "source": "xkcd #844 (CC BY-NC 2.5)"
     },
     {
       "id": "automation-reality",
@@ -65,6 +101,16 @@
       "source": "xkcd #1319 (CC BY-NC 2.5)"
     },
     {
+      "id": "xkcd-worth-the-time",
+      "category": "01-dev-lifecycle",
+      "title": "자동화 가성비 공식 표 (5년 기준 본전 계산기)",
+      "caption": "매일 1분 아끼는 작업을 자동화하는 데 하루 이상 쓰면 손해지만, 개발자는 이미 이틀째 스크립트를 짜고 있다.",
+      "path": "images/01-dev-lifecycle/xkcd-worth-the-time.png",
+      "width": 540,
+      "tags": ["자동화", "생산성", "표", "xkcd"],
+      "source": "xkcd #1205 (CC BY-NC 2.5)"
+    },
+    {
       "id": "client-spec-change",
       "category": "01-dev-lifecycle",
       "title": "배포 이틀 전에 고객이 사양을 변경하자고 할 때 (GIF)",
@@ -73,6 +119,37 @@
       "width": 440,
       "tags": ["기획변경", "사양변경", "마감", "움짤"],
       "source": "Luavis/life-of-programmer"
+    },
+    {
+      "id": "mockup-click",
+      "category": "01-dev-lifecycle",
+      "title": "클라이언트가 프로토타입 목업 이미지를 클릭하려고 할 때 (GIF)",
+      "caption": "\"어? 여기 버튼 눌러도 아무 일도 안 일어나는데요?\" — \"그건 그냥 PPT 캡처입니다...\"",
+      "path": "images/01-dev-lifecycle/mockup-click.gif",
+      "width": 440,
+      "tags": ["프로토타입", "목업", "클라이언트", "움짤"],
+      "source": "Luavis/life-of-programmer"
+    },
+
+    {
+      "id": "drake-console-log",
+      "category": "02-coding-debugging",
+      "title": "디버거 쓰기 vs console.log(\"aaaaaa\")",
+      "caption": "훌륭한 IDE 브레이크포인트 디버거를 놔두고 결국 `console.log(\"got here\"); console.log(\"aaaaaa\");`로 돌아온다.",
+      "path": "images/02-coding-debugging/drake-console-log.png",
+      "width": 460,
+      "tags": ["console.log", "디버깅", "드레이크", "국룰"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "cat-debugging",
+      "category": "02-coding-debugging",
+      "title": "버그가 너무 안 풀려서 결국 고양이가 직접 참전함",
+      "caption": "한숨 쉬며 화면만 노려보고 있었더니 집사 대신 팔 괴고 코드를 분석해 주는 시니어 냥이.",
+      "path": "images/02-coding-debugging/cat-debugging.png",
+      "width": 480,
+      "tags": ["고양이", "디버깅", "페어프로그래밍", "버그"],
+      "source": "r/ProgrammerHumor"
     },
     {
       "id": "refactor-pingu",
@@ -85,6 +162,36 @@
       "source": "codewithpom/dev-meme"
     },
     {
+      "id": "scissors-lock-works",
+      "category": "02-coding-debugging",
+      "title": "공식 문서 안 읽고 짰는데 어쨌든 돌아갈 때",
+      "caption": "가위 손잡이에 자물쇠를 걸어 잠근 캐비닛. 설계 의도는 전혀 아니지만 일단 문은 안 열린다.",
+      "path": "images/02-coding-debugging/scissors-lock-works.png",
+      "width": 480,
+      "tags": ["일단돌아감", "공식문서", "임시처리", "공감"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "chandelier-copy-paste",
+      "category": "02-coding-debugging",
+      "title": "내 코드 일부가 안 돌아가서 인터넷 코드로 대충 대체했을 때",
+      "caption": "헤드라이트가 고장 나서 황금 샹들리에를 달아놓은 자동차. 주변 코드랑 분위기는 안 맞지만 일단 환하다.",
+      "path": "images/02-coding-debugging/chandelier-copy-paste.png",
+      "width": 480,
+      "tags": ["복붙", "스택오버플로우", "누더기코드", "해결"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "compiler-linker-runtime",
+      "category": "02-coding-debugging",
+      "title": "컴파일 에러 잡았더니 뒤에 기다리고 있는 최종 보스들",
+      "caption": "\"잘 가라 컴파일 에러! 이제 고생 끝!\" → 몽둥이 든 링커 에러 → 초대형 괴물 런타임 에러.",
+      "path": "images/02-coding-debugging/compiler-linker-runtime.png",
+      "width": 460,
+      "tags": ["컴파일에러", "런타임에러", "디버깅", "C++"],
+      "source": "codewithpom/dev-meme"
+    },
+    {
       "id": "debugging-mystery",
       "category": "02-coding-debugging",
       "title": "디버깅: 탐정·피해자·범인이 모두 나인 추리 게임",
@@ -93,6 +200,26 @@
       "width": 540,
       "tags": ["디버깅", "git-blame", "추리게임", "과거의나"],
       "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "xkcd-future-self",
+      "category": "02-coding-debugging",
+      "title": "과거의 내가 미래의 나에게 남긴 소름 돋는 주석",
+      "caption": "\"미래의 나에게: 이 파일을 열었다면 파서 함수가 결국 터졌다는 뜻이겠지. 못 고치니까 새로 짜라. 추신: 아이슬란드 여행은 갔니?\"",
+      "path": "images/02-coding-debugging/xkcd-future-self.png",
+      "width": 360,
+      "tags": ["주석", "과거의나", "레거시", "xkcd"],
+      "source": "xkcd #1421 (CC BY-NC 2.5)"
+    },
+    {
+      "id": "xkcd-code-quality",
+      "category": "02-coding-debugging",
+      "title": "코드 리뷰 극딜: \"불타는 버스도 일단은 굴러가거든\"",
+      "caption": "\"아무튼 지금은 잘 돌아가잖아요!\" — \"불타고 있는 버스도 일단은 잘 굴러가지.\"",
+      "path": "images/02-coding-debugging/xkcd-code-quality.png",
+      "width": 520,
+      "tags": ["코드리뷰", "코드품질", "스파게티", "xkcd"],
+      "source": "xkcd #1695 (CC BY-NC 2.5)"
     },
     {
       "id": "while-vs-dowhile",
@@ -155,6 +282,37 @@
       "source": "Luavis/life-of-programmer"
     },
     {
+      "id": "first-run",
+      "category": "02-coding-debugging",
+      "title": "몇 시간 코딩 후 내 스크립트를 처음 실행해 봤을 때 (GIF)",
+      "caption": "중간에 한 번도 안 돌려보고 300줄 짠 뒤 실행 버튼을 누른 최후.",
+      "path": "images/02-coding-debugging/first-run.gif",
+      "width": 440,
+      "tags": ["첫실행", "에러폭발", "스크립트", "움짤"],
+      "source": "Luavis/life-of-programmer"
+    },
+    {
+      "id": "script-works",
+      "category": "02-coding-debugging",
+      "title": "고생하던 내 스크립트가 드디어 작동되는 순간 (GIF)",
+      "caption": "개발자 도파민이 최고조에 달하는 순간.",
+      "path": "images/02-coding-debugging/script-works.gif",
+      "width": 440,
+      "tags": ["성공", "도파민", "쾌감", "움짤"],
+      "source": "Luavis/life-of-programmer"
+    },
+    {
+      "id": "regex-oneshot",
+      "category": "02-coding-debugging",
+      "title": "정규표현식을 써서 한 방에 원하는 결과를 뽑아냈을 때 (GIF)",
+      "caption": "나도 모르게 천재 해커가 된 것 같은 착각이 드는 마법.",
+      "path": "images/02-coding-debugging/regex-oneshot.gif",
+      "width": 440,
+      "tags": ["정규표현식", "Regex", "원샷", "움짤"],
+      "source": "Luavis/life-of-programmer"
+    },
+
+    {
       "id": "frontend-vs-backend",
       "category": "03-frontend-ux",
       "title": "프론트엔드 vs 백엔드 현실 고증",
@@ -163,6 +321,36 @@
       "width": 520,
       "tags": ["프론트엔드", "백엔드", "현실고증", "서버"],
       "source": "codewithpom/dev-meme"
+    },
+    {
+      "id": "css-air-conditioner",
+      "category": "03-frontend-ux",
+      "title": ".air-conditioner { margin-left: -25px; }",
+      "caption": "현실 세계에 CSS 음수 마진을 잘못 적용한 호텔 방 에어컨.",
+      "path": "images/03-frontend-ux/css-air-conditioner.png",
+      "width": 460,
+      "tags": ["CSS", "margin", "레이아웃", "프론트엔드"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "js-11-plus-minus",
+      "category": "03-frontend-ux",
+      "title": "\"JavaScript가 제일 좋아!\" → 취한 JS: \"11\" + 1 = \"111\", \"11\" - 1 = 10",
+      "caption": "문자열에 1을 더하면 문자열이 되고, 1을 빼면 숫자가 되는 자바스크립트의 경이로운 타입 변환.",
+      "path": "images/03-frontend-ux/js-11-plus-minus.png",
+      "width": 480,
+      "tags": ["JavaScript", "타입변환", "프론트엔드", "SrGrafo"],
+      "source": "codewithpom/dev-meme"
+    },
+    {
+      "id": "js-framework-ricky",
+      "category": "03-frontend-ux",
+      "title": "\"보지 마 리키! JS 프레임워크 병에 물든다!\"",
+      "caption": "\"이미 늦었어요 엄마. 전 지금 차세대 초경량 TypeScript 기반 Node/Deno 호환 프레임워크를 만들고 있어요.\"",
+      "path": "images/03-frontend-ux/js-framework-ricky.png",
+      "width": 440,
+      "tags": ["JavaScript", "프레임워크", "프론트엔드", "만화"],
+      "source": "Extra Fabulous Comics 패러디"
     },
     {
       "id": "ui-simple-tollgate",
@@ -195,6 +383,16 @@
       "source": "codewithpom/dev-meme"
     },
     {
+      "id": "british-css-color",
+      "category": "03-frontend-ux",
+      "title": "영국 개발자가 CSS에서 color 칠 때마다 느끼는 불편함",
+      "caption": "`colour`가 아니라 미국식 `color`로 써야만 먹히는 CSS에 대한 사소한 고찰.",
+      "path": "images/03-frontend-ux/british-css-color.png",
+      "width": 460,
+      "tags": ["CSS", "영어", "프론트엔드", "소소한고통"],
+      "source": "codewithpom/dev-meme"
+    },
+    {
       "id": "html-js-css-body",
       "category": "03-frontend-ux",
       "title": "HTML · JavaScript · CSS 한 방에 이해하기",
@@ -203,6 +401,27 @@
       "width": 500,
       "tags": ["HTML", "CSS", "JavaScript", "프론트엔드"],
       "source": "웹 개발 고전 짤"
+    },
+    {
+      "id": "new-css-applied",
+      "category": "03-frontend-ux",
+      "title": "새로운 CSS를 처음으로 적용해 봤을 때 (GIF)",
+      "caption": "분명 버튼 색깔 하나 바꿨는데 화면 전체 레이아웃이 우주로 날아가 버림.",
+      "path": "images/03-frontend-ux/new-css-applied.gif",
+      "width": 440,
+      "tags": ["CSS", "레이아웃붕괴", "프론트엔드", "움짤"],
+      "source": "Luavis/life-of-programmer"
+    },
+
+    {
+      "id": "daemon-stop-priest",
+      "category": "04-deploy-git-infra",
+      "title": "서버실에 성수 뿌리기: # /etc/init.d/daemon stop",
+      "caption": "배포 전 경건한 기도 메타의 끝판왕 — 데몬(악마)을 물리적으로 퇴치하는 인프라 운영.",
+      "path": "images/04-deploy-git-infra/daemon-stop-priest.png",
+      "width": 520,
+      "tags": ["서버실", "기도메타", "Linux", "daemon"],
+      "source": "r/ProgrammerHumor"
     },
     {
       "id": "xkcd-dependency",
@@ -245,6 +464,36 @@
       "source": "xkcd #927 (CC BY-NC 2.5)"
     },
     {
+      "id": "how-vpn-works",
+      "category": "04-deploy-git-infra",
+      "title": "VPN의 작동 원리 (초간단 시각화)",
+      "caption": "중간 경유지(터널링)를 한 번 거쳐서 트래픽을 받아 마시는 완벽한 비유.",
+      "path": "images/04-deploy-git-infra/how-vpn-works.png",
+      "width": 460,
+      "tags": ["VPN", "네트워크", "프록시", "보안"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "chrome-2gb-ram",
+      "category": "04-deploy-git-infra",
+      "title": "RAM 2GB 컴퓨터에 크롬 띄우기",
+      "caption": "경차 트렁크에 3인용 거대 소파(Chrome)를 쑤셔 넣는 눈물겨운 메모리 사투.",
+      "path": "images/04-deploy-git-infra/chrome-2gb-ram.png",
+      "width": 520,
+      "tags": ["Chrome", "RAM", "메모리부족", "인프라"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "antivirus-sus",
+      "category": "04-deploy-git-infra",
+      "title": "새 백신 프로그램을 설치했을 때 컴퓨터의 반응",
+      "caption": "\"컴퓨터야, 새 백신이야 인사해!\" → \"안녕!\" → 컴퓨터: \"너 바이러스처럼 들리는데?\"",
+      "path": "images/04-deploy-git-infra/antivirus-sus.png",
+      "width": 460,
+      "tags": ["백신", "보안", "오탐", "System32Comics"],
+      "source": "System32Comics"
+    },
+    {
       "id": "prod-deploy",
       "category": "04-deploy-git-infra",
       "title": "실제 프로덕션 환경으로 deploy하는 순간 (GIF)",
@@ -252,6 +501,16 @@
       "path": "images/04-deploy-git-infra/prod-deploy.gif",
       "width": 440,
       "tags": ["배포", "프로덕션", "장애", "움짤"],
+      "source": "Luavis/life-of-programmer"
+    },
+    {
+      "id": "prod-crashed",
+      "category": "04-deploy-git-infra",
+      "title": "내 코드가 프로덕션에서 박살 났다는 걸 선고받았을 때 (GIF)",
+      "caption": "방금 배포 끝내고 커피 한 모금 마시려던 찰나 슬랙 알람이 폭주하기 시작했다.",
+      "path": "images/04-deploy-git-infra/prod-crashed.gif",
+      "width": 440,
+      "tags": ["장애", "프로덕션", "롤백", "움짤"],
       "source": "Luavis/life-of-programmer"
     },
     {
@@ -275,6 +534,128 @@
       "source": "Luavis/life-of-programmer"
     },
     {
+      "id": "root-access",
+      "category": "04-deploy-git-infra",
+      "title": "시스템 관리자로부터 root 권한을 받았을 때 (GIF)",
+      "caption": "큰 힘에는 큰 책임(`rm -rf` 주의)이 따릅니다.",
+      "path": "images/04-deploy-git-infra/root-access.gif",
+      "width": 440,
+      "tags": ["root권한", "sudo", "인프라", "움짤"],
+      "source": "Luavis/life-of-programmer"
+    },
+
+    {
+      "id": "batman-dark-mode",
+      "category": "05-ide-and-tools",
+      "title": "새로운 IDE가 출시됐을 때 개발자의 첫 질문",
+      "caption": "기능보다 먼저 묻는 말: \"검은색(다크 모드)도 나오나요?\"",
+      "path": "images/05-ide-and-tools/batman-dark-mode.png",
+      "width": 480,
+      "tags": ["다크모드", "IDE", "배트맨", "취향"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "vampire-light-ide",
+      "category": "05-ide-and-tools",
+      "title": "각 종족이 가장 두려워하는 것",
+      "caption": "뱀파이어 → 햇빛, 슈퍼맨 → 크립토나이트, 프로그래머 → 라이트 모드 IDE.",
+      "path": "images/05-ide-and-tools/vampire-light-ide.jpg",
+      "width": 440,
+      "tags": ["라이트모드", "눈뽕", "IDE", "다크모드"],
+      "source": "codewithpom/dev-meme"
+    },
+    {
+      "id": "drake-dark-theme",
+      "category": "05-ide-and-tools",
+      "title": "라이트 테마 vs 다크 테마 (드레이크)",
+      "caption": "코드는 역시 새까만 화면에 형광빛 신택스 하이라이팅이 국룰.",
+      "path": "images/05-ide-and-tools/drake-dark-theme.png",
+      "width": 460,
+      "tags": ["다크모드", "VSCode", "드레이크", "테마"],
+      "source": "codewithpom/dev-meme"
+    },
+    {
+      "id": "visual-studio-spoon",
+      "category": "05-ide-and-tools",
+      "title": "10줄짜리 XML 파일 더블클릭했는데 Visual Studio가 켜질 때",
+      "caption": "시리얼 한 그릇 먹으려고 2미터짜리 대왕 숟가락을 꺼내 드는 기분.",
+      "path": "images/05-ide-and-tools/visual-studio-spoon.png",
+      "width": 440,
+      "tags": ["VisualStudio", "IDE", "XML", "과잉스펙"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "java-3-billion",
+      "category": "05-ide-and-tools",
+      "title": "1997년에도 2020년에도 영원히 '30억 대의 기기에서 실행되는 Java'",
+      "caption": "스마트폰이 수십억 대 늘어나도 오라클 인스톨러의 숫자는 늘 30억 대에 머물러 있다.",
+      "path": "images/05-ide-and-tools/java-3-billion.png",
+      "width": 440,
+      "tags": ["Java", "Oracle", "인스톨러", "고전밈"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "java-bootcamp-js",
+      "category": "05-ide-and-tools",
+      "title": "\"넌 JavaScript 맡아!\" / \"저 Java 부트캠프 나왔는데요!\"",
+      "caption": "입사 첫날 내가 배운 언어와 실무 배정 스택이 전혀 다를 때의 절규.",
+      "path": "images/05-ide-and-tools/java-bootcamp-js.png",
+      "width": 360,
+      "tags": ["Java", "JavaScript", "부트캠프", "실무"],
+      "source": "codewithpom/dev-meme"
+    },
+    {
+      "id": "programming-music",
+      "category": "05-ide-and-tools",
+      "title": "음악 장르로 설명하는 프로그래밍 언어 8종",
+      "caption": "JS는 뭐든 다 하는 원맨밴드, Java는 수업을 들어야 이해되는 17세기 교향곡, Lisp은 팬들이 무서운 블랙메탈.",
+      "path": "images/05-ide-and-tools/programming-music.png",
+      "width": 440,
+      "tags": ["프로그래밍언어", "PHP", "JavaScript", "Haskell", "Toggl"],
+      "source": "Toggl / Mart Virkus"
+    },
+    {
+      "id": "loop-ij-law",
+      "category": "05-ide-and-tools",
+      "title": "\"왜 반복문 변수명은 항상 i, j만 써?\" → \"그건 법이야!\"",
+      "caption": "포르트란 시절부터 내려온 인류 개발자 불문율 (`for (let i = 0; ...)`).",
+      "path": "images/05-ide-and-tools/loop-ij-law.png",
+      "width": 460,
+      "tags": ["반복문", "변수명", "네이밍", "불문율"],
+      "source": "codewithpom/dev-meme"
+    },
+    {
+      "id": "camelcase-pooh",
+      "category": "05-ide-and-tools",
+      "title": "NewVar vs newVar (카멜케이스의 품격)",
+      "caption": "첫 글자만 소문자로 바꿨을 뿐인데 갑자기 턱시도 입은 클린 코드 느낌이 난다.",
+      "path": "images/05-ide-and-tools/camelcase-pooh.png",
+      "width": 460,
+      "tags": ["카멜케이스", "네이밍", "컨벤션", "푸우"],
+      "source": "codewithpom/dev-meme"
+    },
+    {
+      "id": "b99-10-number-systems",
+      "category": "05-ide-and-tools",
+      "title": "\"진법 10개 대봐\" → \"십진법, 이진법\" (이진수 개그)",
+      "caption": "세상에는 10종류의 사람이 있다. 이진법을 아는 사람과 모르는 사람.",
+      "path": "images/05-ide-and-tools/b99-10-number-systems.png",
+      "width": 480,
+      "tags": ["이진법", "브루클린99", "컴공개그", "진법"],
+      "source": "codewithpom/dev-meme"
+    },
+
+    {
+      "id": "google-monkey",
+      "category": "05-dev-life",
+      "title": "의사: \"구글링한다고 의사가 되진 않아요\" / 개발자: (눈치)",
+      "caption": "검색 실력이 곧 연차인 개발자 업계에서는 뜨끔해서 눈을 피할 수밖에 없는 말.",
+      "path": "images/05-dev-life/google-monkey.png",
+      "width": 460,
+      "tags": ["구글링", "검색실력", "눈치", "국룰"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
       "id": "stackoverflow-yes",
       "category": "05-dev-life",
       "title": "\"개발자시죠? 스택오버플로우 복붙하는 거 맞죠?\"",
@@ -293,6 +674,66 @@
       "width": 460,
       "tags": ["공식문서", "RTFM", "스택오버플로우", "프렌즈"],
       "source": "codewithpom/dev-meme"
+    },
+    {
+      "id": "patrick-code-vs-life",
+      "category": "05-dev-life",
+      "title": "내 코드 고칠 때 vs 내 인생 문제 고칠 때 (뚱이)",
+      "caption": "코드 버그는 현미경 들고 분석하면서 정작 내 생활 패턴과 인생 버그는 못 고침.",
+      "path": "images/05-dev-life/patrick-code-vs-life.png",
+      "width": 480,
+      "tags": ["뚱이", "현실", "개발자일상", "스폰지밥"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "how-coffee-works",
+      "category": "05-dev-life",
+      "title": "개발자의 생물학적 구조: 커피 → 마법 → 코드",
+      "caption": "오전 아이스 아메리카노가 공급되지 않으면 컴파일 자체가 중단되는 인체 메커니즘.",
+      "path": "images/05-dev-life/how-coffee-works.png",
+      "width": 420,
+      "tags": ["커피", "아아", "카페인", "개발자"],
+      "source": "codewithpom/dev-meme"
+    },
+    {
+      "id": "office-memes-vs-coding",
+      "category": "05-dev-life",
+      "title": "개발밈 구경할 때 vs 실제 코딩할 때",
+      "caption": "지금 이 README 보면서 웃고 있지만 5분 뒤에 에러 로그 보면 다시 울어야 함.",
+      "path": "images/05-dev-life/office-memes-vs-coding.png",
+      "width": 460,
+      "tags": ["개발밈", "더오피스", "현타", "공감"],
+      "source": "codewithpom/dev-meme"
+    },
+    {
+      "id": "friends-pain-humor",
+      "category": "05-dev-life",
+      "title": "개발밈을 보고 있는 개발자의 속마음",
+      "caption": "\"아, 내 고통을 기반으로 한 유머군. 하하하...\" (웃고 있지만 눈물이 난다).",
+      "path": "images/05-dev-life/friends-pain-humor.png",
+      "width": 460,
+      "tags": ["개발밈", "프렌즈", "고통", "공감"],
+      "source": "r/ProgrammerHumor"
+    },
+    {
+      "id": "pikachu-non-programmer",
+      "category": "05-dev-life",
+      "title": "비개발자 친구한테 개발밈 보냈는데 안 웃길 때",
+      "caption": "나 혼자 5분간 웃다가 보냈는데 \"...이게 왜 웃겨?\"라는 답장이 왔을 때의 충격.",
+      "path": "images/05-dev-life/pikachu-non-programmer.png",
+      "width": 440,
+      "tags": ["피카츄", "비개발자", "개발밈", "공감"],
+      "source": "codewithpom/dev-meme"
+    },
+    {
+      "id": "squidward-free-trial",
+      "category": "05-dev-life",
+      "title": "15일 무료 체험 → '카드 정보를 입력하세요'",
+      "caption": "신나서 가입하려다가 결제 카드 입력창 보자마자 빛의 속도로 탭 닫기.",
+      "path": "images/05-dev-life/squidward-free-trial.png",
+      "width": 460,
+      "tags": ["무료체험", "구독", "징징이", "SaaS"],
+      "source": "r/ProgrammerHumor"
     },
     {
       "id": "xkcd-compiling",
@@ -392,6 +833,16 @@
       "path": "images/05-dev-life/demo-no-one-noticed.gif",
       "width": 440,
       "tags": ["시연", "발표", "버그", "움짤"],
+      "source": "Luavis/life-of-programmer"
+    },
+    {
+      "id": "weekend-escape",
+      "category": "05-dev-life",
+      "title": "다들 버그 고치고 있는데 내 일 끝나서 주말에 놀러 갈 때 (GIF)",
+      "caption": "슬랙 알림 끄고 유유히 퇴근하는 승리자의 발걸음.",
+      "path": "images/05-dev-life/weekend-escape.gif",
+      "width": 440,
+      "tags": ["칼퇴", "주말", "퇴근", "움짤"],
       "source": "Luavis/life-of-programmer"
     }
   ]

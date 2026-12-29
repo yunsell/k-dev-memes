@@ -85,6 +85,19 @@ for (const cat of categories) {
 }
 
 lines.push(``);
+lines.push(`<details>`);
+lines.push(`<summary>🔎 전체 ${memes.length}개 짤방 제목 한눈에 보기 (빠른 점프)</summary>`);
+lines.push(``);
+for (const cat of categories) {
+  const items = memes.filter((m) => m.category === cat.id);
+  lines.push(`**${cat.emoji} ${cat.title}**`);
+  for (const m of items) {
+    lines.push(`- [${m.title}](#meme-${m.id})`);
+  }
+  lines.push(``);
+}
+lines.push(`</details>`);
+lines.push(``);
 lines.push(`- 👉 [🤝 새로운 개발밈 제보 / PR 기여 방법](#-새로운-개발밈-제보--기여-방법)`);
 lines.push(`- 👉 [⚖️ 출처 및 삭제 요청 안내](#️-출처-및-삭제-요청-안내)`);
 lines.push(``);
@@ -105,6 +118,7 @@ for (const cat of categories) {
     const width = m.width ?? 500;
     const tagBadges = (m.tags ?? []).map((t) => `<code>#${t}</code>`).join(' ');
 
+    lines.push(`<a id="meme-${m.id}"></a>`);
     lines.push(`### ${m.title}`);
     lines.push(``);
     lines.push(`${m.caption}`);
